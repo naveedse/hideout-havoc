@@ -16,7 +16,7 @@ A 2D arcade shooter that runs in a phone or desktop browser: twelve stages, a ta
 
 ## Contribute
 
-Bug reports and pull requests are welcome. Run `npm test` and `npm run build` in `game/` first. For a big change, open an issue before you start.
+Bug reports and pull requests are welcome. Start with [CONTRIBUTING.md](CONTRIBUTING.md) and the [starter tasks](https://github.com/naveedse/hideout-havoc/labels/good%20first%20issue).
 
 The original full-size art and sound are not in this repository, so `npm run assets` only works for the owner. The finished files the game needs are included.
 
