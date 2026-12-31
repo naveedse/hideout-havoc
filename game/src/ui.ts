@@ -245,9 +245,9 @@ function countUp(total: number) {
   const tick = (t: number) => {
     const k = Math.min(1, (t - t0) / 1200)
     el.textContent = num(Math.round(total * k))
-    if (k < 1 && el.isConnected) requestAnimationFrame(tick)
+    if (k < 1 && el.isConnected) if (matchMedia('(prefers-reduced-motion: reduce)').matches) { el.textContent = num(total); return } requestAnimationFrame(tick) requestAnimationFrame(tick)
   }
-  requestAnimationFrame(tick)
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) { el.textContent = num(total); return } requestAnimationFrame(tick) requestAnimationFrame(tick)
 }
 
 export function gameOver(p: Profile, stage: number, r: RunResult) {
