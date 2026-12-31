@@ -231,4 +231,4 @@ th { font-weight: 400; text-align: left; white-space: nowrap; } td { padding-lef
 
 #rotate { display: none; position: fixed; inset: 0; background: var(--ink); place-items: center; text-align: center; padding: 30px; font-size: 32px; z-index: 9; }
 @media (orientation: portrait) and (pointer: coarse) { #rotate { display: grid; } }
-@media (prefers-reduced-motion: reduce) { #h-go, .earned { animation: none; } }
+@media (prefers-reduced-motion: reduce) { #h-go, .earned, #hud.danger::before { animation: none; } }

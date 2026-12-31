@@ -49,6 +49,9 @@ function mute() {
   save()
 }
 
+/** With flashing lights off, the low-health warning stays steady: see .calm in style.css. */
+const applyLights = () => document.body.classList.toggle('calm', !profile.lights)
+
 const newRun = () => { profile.chances = CHANCES; save() }
 
 /** Loads what every screen needs and stays alive to host the sound. */
@@ -77,6 +80,7 @@ class Boot extends Phaser.Scene {
     navigator.storage?.persist?.().catch(() => {}) // asks the browser not to clear the save; a refusal is fine
     online.sendProgress(profile)
     initSound(this, profile)
+    applyLights()
     ui.muteButton(profile)
     document.querySelector<HTMLElement>('#mute')!.onclick = mute
     addEventListener('keydown', e => { if (e.code === 'KeyM' && !(e.target as HTMLElement).closest('input, textarea') && !e.repeat && !e.metaKey && !e.ctrlKey) mute() })
@@ -291,6 +295,7 @@ const actions: Record<string, (arg: string) => void> = {
     const key = arg as 'sound' | 'music' | 'lights'
     profile[key] = !profile[key]
     applySettings()
+    applyLights()
     save()
     if (running()) ui.paused(profile)
     else ui.settings(profile)
