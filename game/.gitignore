@@ -1,0 +1,8 @@
+node_modules
+dist
+dist-portal
+hideout-havoc-portal.zip
+deploy/host
+*.db*
+*.env
+.DS_Store

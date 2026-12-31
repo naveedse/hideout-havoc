@@ -1,0 +1,21 @@
+[Unit]
+Description=Hideout Havoc: registration, awards and feedback
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=hideout
+WorkingDirectory=/var/www/hideout-havoc.aivon.co/server
+EnvironmentFile=/etc/hideout-havoc.env
+ExecStart=/usr/bin/env node server.js
+Restart=always
+RestartSec=5
+UMask=0077
+StateDirectory=hideout-havoc
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,3059 @@
+{
+ "canvas": [
+  1000,
+  720
+ ],
+ "ground": [
+  500,
+  690
+ ],
+ "howTo": "Draw the body with its ground point on the floor. Draw the arms over it with 'pivot' placed on the body's 'shoulder', and rotate the arms around that pivot. Arms are drawn level: heroes point right, enemies point left. Shots start at 'muzzle', rotated the same way. All points are pixels on the 1000 x 720 canvas.",
+ "characters": {
+  "hero": {
+   "bodies": {
+    "body-idle": {
+     "file": "hero/body-idle.png",
+     "shoulder": [
+      429.6,
+      441.2
+     ]
+    },
+    "body-crouch-aim": {
+     "file": "hero/body-crouch-aim.png",
+     "shoulder": [
+      420.0,
+      482.9
+     ]
+    },
+    "body-duck": {
+     "file": "hero/body-duck.png",
+     "shoulder": [
+      411.4,
+      488.9
+     ]
+    },
+    "body-jump": {
+     "file": "hero/body-jump.png",
+     "shoulder": [
+      415.0,
+      420.1
+     ]
+    },
+    "body-fall": {
+     "file": "hero/body-fall.png",
+     "shoulder": [
+      410.6,
+      408.8
+     ]
+    },
+    "body-run-1": {
+     "file": "hero/body-run-1.png",
+     "shoulder": [
+      423.3,
+      423.6
+     ]
+    },
+    "body-run-2": {
+     "file": "hero/body-run-2.png",
+     "shoulder": [
+      423.1,
+      423.6
+     ]
+    },
+    "body-run-3": {
+     "file": "hero/body-run-3.png",
+     "shoulder": [
+      423.1,
+      423.6
+     ]
+    },
+    "body-run-4": {
+     "file": "hero/body-run-4.png",
+     "shoulder": [
+      423.3,
+      423.6
+     ]
+    },
+    "body-run-5": {
+     "file": "hero/body-run-5.png",
+     "shoulder": [
+      423.1,
+      423.6
+     ]
+    },
+    "body-run-6": {
+     "file": "hero/body-run-6.png",
+     "shoulder": [
+      423.1,
+      423.6
+     ]
+    }
+   },
+   "arms": {
+    "arms-blaster": {
+     "file": "hero/arms-blaster.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      521.4,
+      370.5
+     ]
+    },
+    "arms-rapid": {
+     "file": "hero/arms-rapid.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      528.7,
+      370.5
+     ]
+    },
+    "arms-scatter": {
+     "file": "hero/arms-scatter.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      517.0,
+      357.1
+     ]
+    },
+    "arms-longshot": {
+     "file": "hero/arms-longshot.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      563.4,
+      361.7
+     ]
+    },
+    "arms-boomer": {
+     "file": "hero/arms-boomer.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      521.0,
+      368.5
+     ]
+    }
+   }
+  },
+  "scout": {
+   "bodies": {
+    "body-aim": {
+     "file": "scout/body-aim.png",
+     "shoulder": [
+      587.5,
+      383.2
+     ]
+    }
+   },
+   "arms": {
+    "arms": {
+     "file": "scout/arms.png",
+     "pivot": [
+      750,
+      360
+     ],
+     "muzzle": [
+      421.0,
+      362.0
+     ]
+    }
+   }
+  },
+  "gunner": {
+   "bodies": {
+    "body-aim": {
+     "file": "gunner/body-aim.png",
+     "shoulder": [
+      626.0,
+      411.1
+     ]
+    }
+   },
+   "arms": {
+    "arms": {
+     "file": "gunner/arms.png",
+     "pivot": [
+      750,
+      360
+     ],
+     "muzzle": [
+      407.0,
+      417.0
+     ]
+    }
+   }
+  },
+  "sniper": {
+   "bodies": {
+    "body-aim": {
+     "file": "sniper/body-aim.png",
+     "shoulder": [
+      580.4,
+      405.3
+     ]
+    }
+   },
+   "arms": {
+    "arms": {
+     "file": "sniper/arms.png",
+     "pivot": [
+      750,
+      360
+     ],
+     "muzzle": [
+      300.6,
+      383.4
+     ]
+    }
+   }
+  },
+  "shield-trooper": {
+   "bodies": {
+    "body-aim": {
+     "file": "shield-trooper/body-aim.png",
+     "shoulder": [
+      664.4,
+      368.0
+     ]
+    },
+    "body-aim-broken": {
+     "file": "shield-trooper/body-aim-broken.png",
+     "shoulder": [
+      589.1,
+      368.0
+     ]
+    }
+   },
+   "arms": {
+    "arms": {
+     "file": "shield-trooper/arms.png",
+     "pivot": [
+      750,
+      360
+     ],
+     "muzzle": [
+      464.7,
+      361.8
+     ]
+    }
+   }
+  },
+  "heavy": {
+   "bodies": {
+    "body-aim": {
+     "file": "heavy/body-aim.png",
+     "shoulder": [
+      615.1,
+      308.9
+     ]
+    }
+   },
+   "arms": {
+    "arms": {
+     "file": "heavy/arms.png",
+     "pivot": [
+      750,
+      360
+     ],
+     "muzzle": [
+      391.9,
+      493.0
+     ]
+    }
+   }
+  },
+  "scout-jungle": {
+   "bodies": {
+    "body-aim": {
+     "file": "scout-jungle/body-aim.png",
+     "shoulder": [
+      562.6,
+      405.4
+     ]
+    }
+   },
+   "arms": {
+    "arms": {
+     "file": "scout-jungle/arms.png",
+     "pivot": [
+      750,
+      360
+     ],
+     "muzzle": [
+      468.4,
+      352.6
+     ]
+    }
+   }
+  },
+  "gunner-jungle": {
+   "bodies": {
+    "body-aim": {
+     "file": "gunner-jungle/body-aim.png",
+     "shoulder": [
+      594.3,
+      378.6
+     ]
+    }
+   },
+   "arms": {
+    "arms": {
+     "file": "gunner-jungle/arms.png",
+     "pivot": [
+      750,
+      360
+     ],
+     "muzzle": [
+      413.3,
+      425.6
+     ]
+    }
+   }
+  },
+  "scout-dockyard": {
+   "bodies": {
+    "body-aim": {
+     "file": "scout-dockyard/body-aim.png",
+     "shoulder": [
+      570.4,
+      398.0
+     ]
+    }
+   },
+   "arms": {
+    "arms": {
+     "file": "scout-dockyard/arms.png",
+     "pivot": [
+      750,
+      360
+     ],
+     "muzzle": [
+      463.9,
+      354.0
+     ]
+    }
+   }
+  },
+  "scout-desert": {
+   "bodies": {
+    "body-aim": {
+     "file": "scout-desert/body-aim.png",
+     "shoulder": [
+      577.0,
+      398.0
+     ]
+    }
+   },
+   "arms": {
+    "arms": {
+     "file": "scout-desert/arms.png",
+     "pivot": [
+      750,
+      360
+     ],
+     "muzzle": [
+      463.9,
+      354.0
+     ]
+    }
+   }
+  },
+  "gunner-desert": {
+   "bodies": {
+    "body-aim": {
+     "file": "gunner-desert/body-aim.png",
+     "shoulder": [
+      599.1,
+      381.9
+     ]
+    }
+   },
+   "arms": {
+    "arms": {
+     "file": "gunner-desert/arms.png",
+     "pivot": [
+      750,
+      360
+     ],
+     "muzzle": [
+      414.9,
+      416.8
+     ]
+    }
+   }
+  },
+  "sniper-desert": {
+   "bodies": {
+    "body-aim": {
+     "file": "sniper-desert/body-aim.png",
+     "shoulder": [
+      570.5,
+      398.0
+     ]
+    }
+   },
+   "arms": {
+    "arms": {
+     "file": "sniper-desert/arms.png",
+     "pivot": [
+      750,
+      360
+     ],
+     "muzzle": [
+      294.1,
+      368.9
+     ]
+    }
+   }
+  },
+  "shield-trooper-desert": {
+   "bodies": {
+    "body-aim": {
+     "file": "shield-trooper-desert/body-aim.png",
+     "shoulder": [
+      662.0,
+      381.6
+     ]
+    },
+    "body-aim-broken": {
+     "file": "shield-trooper-desert/body-aim-broken.png",
+     "shoulder": [
+      586.0,
+      383.1
+     ]
+    }
+   },
+   "arms": {
+    "arms": {
+     "file": "shield-trooper-desert/arms.png",
+     "pivot": [
+      750,
+      360
+     ],
+     "muzzle": [
+      437.1,
+      348.1
+     ]
+    }
+   }
+  },
+  "scout-hq": {
+   "bodies": {
+    "body-aim": {
+     "file": "scout-hq/body-aim.png",
+     "shoulder": [
+      574.9,
+      398.0
+     ]
+    }
+   },
+   "arms": {
+    "arms": {
+     "file": "scout-hq/arms.png",
+     "pivot": [
+      750,
+      360
+     ],
+     "muzzle": [
+      463.9,
+      354.0
+     ]
+    }
+   }
+  },
+  "gunner-hq": {
+   "bodies": {
+    "body-aim": {
+     "file": "gunner-hq/body-aim.png",
+     "shoulder": [
+      600.7,
+      378.4
+     ]
+    }
+   },
+   "arms": {
+    "arms": {
+     "file": "gunner-hq/arms.png",
+     "pivot": [
+      750,
+      360
+     ],
+     "muzzle": [
+      407.5,
+      427.6
+     ]
+    }
+   }
+  },
+  "sniper-hq": {
+   "bodies": {
+    "body-aim": {
+     "file": "sniper-hq/body-aim.png",
+     "shoulder": [
+      573.3,
+      400.9
+     ]
+    }
+   },
+   "arms": {
+    "arms": {
+     "file": "sniper-hq/arms.png",
+     "pivot": [
+      750,
+      360
+     ],
+     "muzzle": [
+      294.1,
+      368.9
+     ]
+    }
+   }
+  },
+  "shield-trooper-hq": {
+   "bodies": {
+    "body-aim": {
+     "file": "shield-trooper-hq/body-aim.png",
+     "shoulder": [
+      662.0,
+      380.1
+     ]
+    },
+    "body-aim-broken": {
+     "file": "shield-trooper-hq/body-aim-broken.png",
+     "shoulder": [
+      586.0,
+      383.1
+     ]
+    }
+   },
+   "arms": {
+    "arms": {
+     "file": "shield-trooper-hq/arms.png",
+     "pivot": [
+      750,
+      360
+     ],
+     "muzzle": [
+      437.1,
+      348.1
+     ]
+    }
+   }
+  },
+  "scout-frozen": {
+   "bodies": {
+    "body-aim": {
+     "file": "scout-frozen/body-aim.png",
+     "shoulder": [
+      579.6,
+      398.1
+     ]
+    }
+   },
+   "arms": {
+    "arms": {
+     "file": "scout-frozen/arms.png",
+     "pivot": [
+      750,
+      360
+     ],
+     "muzzle": [
+      444.0,
+      333.2
+     ]
+    }
+   }
+  },
+  "gunner-frozen": {
+   "bodies": {
+    "body-aim": {
+     "file": "gunner-frozen/body-aim.png",
+     "shoulder": [
+      608.0,
+      377.0
+     ]
+    }
+   },
+   "arms": {
+    "arms": {
+     "file": "gunner-frozen/arms.png",
+     "pivot": [
+      750,
+      360
+     ],
+     "muzzle": [
+      403.1,
+      402.3
+     ]
+    }
+   }
+  },
+  "sniper-frozen": {
+   "bodies": {
+    "body-aim": {
+     "file": "sniper-frozen/body-aim.png",
+     "shoulder": [
+      596.4,
+      411.7
+     ]
+    }
+   },
+   "arms": {
+    "arms": {
+     "file": "sniper-frozen/arms.png",
+     "pivot": [
+      750,
+      360
+     ],
+     "muzzle": [
+      311.2,
+      344.4
+     ]
+    }
+   }
+  },
+  "shield-trooper-frozen": {
+   "bodies": {
+    "body-aim": {
+     "file": "shield-trooper-frozen/body-aim.png",
+     "shoulder": [
+      665.7,
+      366.7
+     ]
+    },
+    "body-aim-broken": {
+     "file": "shield-trooper-frozen/body-aim-broken.png",
+     "shoulder": [
+      592.2,
+      365.3
+     ]
+    }
+   },
+   "arms": {
+    "arms": {
+     "file": "shield-trooper-frozen/arms.png",
+     "pivot": [
+      750,
+      360
+     ],
+     "muzzle": [
+      497.9,
+      358.6
+     ]
+    }
+   }
+  },
+  "scout-pirate": {
+   "bodies": {
+    "body-aim": {
+     "file": "scout-pirate/body-aim.png",
+     "shoulder": [
+      565.5,
+      394.2
+     ]
+    }
+   },
+   "arms": {
+    "arms": {
+     "file": "scout-pirate/arms.png",
+     "pivot": [
+      750,
+      360
+     ],
+     "muzzle": [
+      433.9,
+      346.9
+     ]
+    }
+   }
+  },
+  "gunner-pirate": {
+   "bodies": {
+    "body-aim": {
+     "file": "gunner-pirate/body-aim.png",
+     "shoulder": [
+      602.7,
+      371.3
+     ]
+    }
+   },
+   "arms": {
+    "arms": {
+     "file": "gunner-pirate/arms.png",
+     "pivot": [
+      750,
+      360
+     ],
+     "muzzle": [
+      406.0,
+      402.3
+     ]
+    }
+   }
+  },
+  "sniper-pirate": {
+   "bodies": {
+    "body-aim": {
+     "file": "sniper-pirate/body-aim.png",
+     "shoulder": [
+      557.7,
+      400.6
+     ]
+    }
+   },
+   "arms": {
+    "arms": {
+     "file": "sniper-pirate/arms.png",
+     "pivot": [
+      750,
+      360
+     ],
+     "muzzle": [
+      295.0,
+      352.8
+     ]
+    }
+   }
+  },
+  "shield-trooper-pirate": {
+   "bodies": {
+    "body-aim": {
+     "file": "shield-trooper-pirate/body-aim.png",
+     "shoulder": [
+      662.0,
+      381.6
+     ]
+    },
+    "body-aim-broken": {
+     "file": "shield-trooper-pirate/body-aim-broken.png",
+     "shoulder": [
+      586.0,
+      383.1
+     ]
+    }
+   },
+   "arms": {
+    "arms": {
+     "file": "shield-trooper-pirate/arms.png",
+     "pivot": [
+      750,
+      360
+     ],
+     "muzzle": [
+      437.1,
+      348.1
+     ]
+    }
+   }
+  },
+  "scout-volcano": {
+   "bodies": {
+    "body-aim": {
+     "file": "scout-volcano/body-aim.png",
+     "shoulder": [
+      572.6,
+      391.3
+     ]
+    }
+   },
+   "arms": {
+    "arms": {
+     "file": "scout-volcano/arms.png",
+     "pivot": [
+      750,
+      360
+     ],
+     "muzzle": [
+      429.6,
+      325.2
+     ]
+    }
+   }
+  },
+  "gunner-volcano": {
+   "bodies": {
+    "body-aim": {
+     "file": "gunner-volcano/body-aim.png",
+     "shoulder": [
+      605.5,
+      374.0
+     ]
+    }
+   },
+   "arms": {
+    "arms": {
+     "file": "gunner-volcano/arms.png",
+     "pivot": [
+      750,
+      360
+     ],
+     "muzzle": [
+      405.4,
+      400.0
+     ]
+    }
+   }
+  },
+  "sniper-volcano": {
+   "bodies": {
+    "body-aim": {
+     "file": "sniper-volcano/body-aim.png",
+     "shoulder": [
+      573.4,
+      400.9
+     ]
+    }
+   },
+   "arms": {
+    "arms": {
+     "file": "sniper-volcano/arms.png",
+     "pivot": [
+      750,
+      360
+     ],
+     "muzzle": [
+      294.1,
+      368.9
+     ]
+    }
+   }
+  },
+  "shield-trooper-volcano": {
+   "bodies": {
+    "body-aim": {
+     "file": "shield-trooper-volcano/body-aim.png",
+     "shoulder": [
+      666.0,
+      374.8
+     ]
+    },
+    "body-aim-broken": {
+     "file": "shield-trooper-volcano/body-aim-broken.png",
+     "shoulder": [
+      591.4,
+      374.8
+     ]
+    }
+   },
+   "arms": {
+    "arms": {
+     "file": "shield-trooper-volcano/arms.png",
+     "pivot": [
+      750,
+      360
+     ],
+     "muzzle": [
+      459.9,
+      360.0
+     ]
+    }
+   }
+  },
+  "scout-ship": {
+   "bodies": {
+    "body-aim": {
+     "file": "scout-ship/body-aim.png",
+     "shoulder": [
+      574.1,
+      399.7
+     ]
+    }
+   },
+   "arms": {
+    "arms": {
+     "file": "scout-ship/arms.png",
+     "pivot": [
+      750,
+      360
+     ],
+     "muzzle": [
+      439.7,
+      332.8
+     ]
+    }
+   }
+  },
+  "gunner-ship": {
+   "bodies": {
+    "body-aim": {
+     "file": "gunner-ship/body-aim.png",
+     "shoulder": [
+      591.0,
+      375.6
+     ]
+    }
+   },
+   "arms": {
+    "arms": {
+     "file": "gunner-ship/arms.png",
+     "pivot": [
+      750,
+      360
+     ],
+     "muzzle": [
+      407.4,
+      400.9
+     ]
+    }
+   }
+  },
+  "sniper-ship": {
+   "bodies": {
+    "body-aim": {
+     "file": "sniper-ship/body-aim.png",
+     "shoulder": [
+      578.7,
+      404.4
+     ]
+    }
+   },
+   "arms": {
+    "arms": {
+     "file": "sniper-ship/arms.png",
+     "pivot": [
+      750,
+      360
+     ],
+     "muzzle": [
+      301.9,
+      342.6
+     ]
+    }
+   }
+  },
+  "shield-trooper-ship": {
+   "bodies": {
+    "body-aim": {
+     "file": "shield-trooper-ship/body-aim.png",
+     "shoulder": [
+      669.3,
+      380.5
+     ]
+    },
+    "body-aim-broken": {
+     "file": "shield-trooper-ship/body-aim-broken.png",
+     "shoulder": [
+      593.2,
+      389.2
+     ]
+    }
+   },
+   "arms": {
+    "arms": {
+     "file": "shield-trooper-ship/arms.png",
+     "pivot": [
+      750,
+      360
+     ],
+     "muzzle": [
+      484.3,
+      342.5
+     ]
+    }
+   }
+  },
+  "scout-rail": {
+   "bodies": {
+    "body-aim": {
+     "file": "scout-rail/body-aim.png",
+     "shoulder": [
+      579.8,
+      390.7
+     ]
+    }
+   },
+   "arms": {
+    "arms": {
+     "file": "scout-rail/arms.png",
+     "pivot": [
+      750,
+      360
+     ],
+     "muzzle": [
+      446.3,
+      329.3
+     ]
+    }
+   }
+  },
+  "gunner-rail": {
+   "bodies": {
+    "body-aim": {
+     "file": "gunner-rail/body-aim.png",
+     "shoulder": [
+      600.2,
+      375.0
+     ]
+    }
+   },
+   "arms": {
+    "arms": {
+     "file": "gunner-rail/arms.png",
+     "pivot": [
+      750,
+      360
+     ],
+     "muzzle": [
+      394.4,
+      399.2
+     ]
+    }
+   }
+  },
+  "sniper-rail": {
+   "bodies": {
+    "body-aim": {
+     "file": "sniper-rail/body-aim.png",
+     "shoulder": [
+      584.1,
+      382.6
+     ]
+    }
+   },
+   "arms": {
+    "arms": {
+     "file": "sniper-rail/arms.png",
+     "pivot": [
+      750,
+      360
+     ],
+     "muzzle": [
+      329.8,
+      343.1
+     ]
+    }
+   }
+  },
+  "shield-trooper-rail": {
+   "bodies": {
+    "body-aim": {
+     "file": "shield-trooper-rail/body-aim.png",
+     "shoulder": [
+      666.8,
+      396.2
+     ]
+    },
+    "body-aim-broken": {
+     "file": "shield-trooper-rail/body-aim-broken.png",
+     "shoulder": [
+      593.5,
+      396.2
+     ]
+    }
+   },
+   "arms": {
+    "arms": {
+     "file": "shield-trooper-rail/arms.png",
+     "pivot": [
+      750,
+      360
+     ],
+     "muzzle": [
+      487.9,
+      342.7
+     ]
+    }
+   }
+  },
+  "scout-hotel": {
+   "bodies": {
+    "body-aim": {
+     "file": "scout-hotel/body-aim.png",
+     "shoulder": [
+      573.5,
+      399.1
+     ]
+    }
+   },
+   "arms": {
+    "arms": {
+     "file": "scout-hotel/arms.png",
+     "pivot": [
+      750,
+      360
+     ],
+     "muzzle": [
+      378.5,
+      396.0
+     ]
+    }
+   }
+  },
+  "gunner-hotel": {
+   "bodies": {
+    "body-aim": {
+     "file": "gunner-hotel/body-aim.png",
+     "shoulder": [
+      584.6,
+      389.2
+     ]
+    }
+   },
+   "arms": {
+    "arms": {
+     "file": "gunner-hotel/arms.png",
+     "pivot": [
+      750,
+      360
+     ],
+     "muzzle": [
+      411.9,
+      393.1
+     ]
+    }
+   }
+  },
+  "sniper-hotel": {
+   "bodies": {
+    "body-aim": {
+     "file": "sniper-hotel/body-aim.png",
+     "shoulder": [
+      580.0,
+      386.9
+     ]
+    }
+   },
+   "arms": {
+    "arms": {
+     "file": "sniper-hotel/arms.png",
+     "pivot": [
+      750,
+      360
+     ],
+     "muzzle": [
+      329.8,
+      348.7
+     ]
+    }
+   }
+  },
+  "shield-trooper-hotel": {
+   "bodies": {
+    "body-aim": {
+     "file": "shield-trooper-hotel/body-aim.png",
+     "shoulder": [
+      663.9,
+      380.4
+     ]
+    },
+    "body-aim-broken": {
+     "file": "shield-trooper-hotel/body-aim-broken.png",
+     "shoulder": [
+      583.4,
+      379.0
+     ]
+    }
+   },
+   "arms": {
+    "arms": {
+     "file": "shield-trooper-hotel/arms.png",
+     "pivot": [
+      750,
+      360
+     ],
+     "muzzle": [
+      496.6,
+      339.8
+     ]
+    }
+   }
+  },
+  "scout-office": {
+   "bodies": {
+    "body-aim": {
+     "file": "scout-office/body-aim.png",
+     "shoulder": [
+      572.1,
+      403.4
+     ]
+    }
+   },
+   "arms": {
+    "arms": {
+     "file": "scout-office/arms.png",
+     "pivot": [
+      750,
+      360
+     ],
+     "muzzle": [
+      448.6,
+      321.8
+     ]
+    }
+   }
+  },
+  "gunner-office": {
+   "bodies": {
+    "body-aim": {
+     "file": "gunner-office/body-aim.png",
+     "shoulder": [
+      609.6,
+      382.6
+     ]
+    }
+   },
+   "arms": {
+    "arms": {
+     "file": "gunner-office/arms.png",
+     "pivot": [
+      750,
+      360
+     ],
+     "muzzle": [
+      398.9,
+      409.4
+     ]
+    }
+   }
+  },
+  "sniper-office": {
+   "bodies": {
+    "body-aim": {
+     "file": "sniper-office/body-aim.png",
+     "shoulder": [
+      573.8,
+      379.0
+     ]
+    }
+   },
+   "arms": {
+    "arms": {
+     "file": "sniper-office/arms.png",
+     "pivot": [
+      750,
+      360
+     ],
+     "muzzle": [
+      323.8,
+      342.7
+     ]
+    }
+   }
+  },
+  "shield-trooper-office": {
+   "bodies": {
+    "body-aim": {
+     "file": "shield-trooper-office/body-aim.png",
+     "shoulder": [
+      659.1,
+      383.4
+     ]
+    },
+    "body-aim-broken": {
+     "file": "shield-trooper-office/body-aim-broken.png",
+     "shoulder": [
+      578.6,
+      389.2
+     ]
+    }
+   },
+   "arms": {
+    "arms": {
+     "file": "shield-trooper-office/arms.png",
+     "pivot": [
+      750,
+      360
+     ],
+     "muzzle": [
+      503.3,
+      349.8
+     ]
+    }
+   }
+  },
+  "boss-back_alley": {
+   "bodies": {
+    "body-aim": {
+     "file": "boss-back_alley/body-aim.png",
+     "shoulder": [
+      560.5,
+      338.9
+     ]
+    }
+   },
+   "arms": {
+    "arms": {
+     "file": "boss-back_alley/arms.png",
+     "pivot": [
+      750,
+      360
+     ],
+     "muzzle": [
+      479.3,
+      419.2
+     ]
+    }
+   }
+  },
+  "boss-dockyard": {
+   "bodies": {
+    "body-aim": {
+     "file": "boss-dockyard/body-aim.png",
+     "shoulder": [
+      591.1,
+      358.7
+     ]
+    }
+   },
+   "arms": {
+    "arms": {
+     "file": "boss-dockyard/arms.png",
+     "pivot": [
+      750,
+      360
+     ],
+     "muzzle": [
+      414.4,
+      393.8
+     ]
+    }
+   }
+  },
+  "boss-jungle_camp": {
+   "bodies": {
+    "body-aim": {
+     "file": "boss-jungle_camp/body-aim.png",
+     "shoulder": [
+      581.6,
+      397.1
+     ]
+    }
+   },
+   "arms": {
+    "arms": {
+     "file": "boss-jungle_camp/arms.png",
+     "pivot": [
+      750,
+      360
+     ],
+     "muzzle": [
+      426.7,
+      390.4
+     ]
+    }
+   }
+  },
+  "boss-desert_fort": {
+   "bodies": {
+    "body-aim": {
+     "file": "boss-desert_fort/body-aim.png",
+     "shoulder": [
+      605.6,
+      314.9
+     ]
+    }
+   },
+   "arms": {
+    "arms": {
+     "file": "boss-desert_fort/arms.png",
+     "pivot": [
+      750,
+      360
+     ],
+     "muzzle": [
+      414.4,
+      393.8
+     ]
+    }
+   }
+  },
+  "boss-frozen_outpost": {
+   "bodies": {
+    "body-aim": {
+     "file": "boss-frozen_outpost/body-aim.png",
+     "shoulder": [
+      613.8,
+      352.5
+     ]
+    }
+   },
+   "arms": {
+    "arms": {
+     "file": "boss-frozen_outpost/arms.png",
+     "pivot": [
+      750,
+      360
+     ],
+     "muzzle": [
+      372.5,
+      420.1
+     ]
+    }
+   }
+  },
+  "boss-pirate_cove": {
+   "bodies": {
+    "body-aim": {
+     "file": "boss-pirate_cove/body-aim.png",
+     "shoulder": [
+      551.8,
+      366.2
+     ]
+    }
+   },
+   "arms": {
+    "arms": {
+     "file": "boss-pirate_cove/arms.png",
+     "pivot": [
+      750,
+      360
+     ],
+     "muzzle": [
+      386.5,
+      401.2
+     ]
+    }
+   }
+  },
+  "boss-volcano_base": {
+   "bodies": {
+    "body-aim": {
+     "file": "boss-volcano_base/body-aim.png",
+     "shoulder": [
+      560.9,
+      400.9
+     ]
+    }
+   },
+   "arms": {
+    "arms": {
+     "file": "boss-volcano_base/arms.png",
+     "pivot": [
+      750,
+      360
+     ],
+     "muzzle": [
+      476.5,
+      393.8
+     ]
+    }
+   }
+  },
+  "boss-cargo_ship": {
+   "bodies": {
+    "body-aim": {
+     "file": "boss-cargo_ship/body-aim.png",
+     "shoulder": [
+      609.5,
+      353.0
+     ]
+    }
+   },
+   "arms": {
+    "arms": {
+     "file": "boss-cargo_ship/arms.png",
+     "pivot": [
+      750,
+      360
+     ],
+     "muzzle": [
+      415.8,
+      422.0
+     ]
+    }
+   }
+  },
+  "boss-rail_yard": {
+   "bodies": {
+    "body-aim": {
+     "file": "boss-rail_yard/body-aim.png",
+     "shoulder": [
+      599.2,
+      375.6
+     ]
+    }
+   },
+   "arms": {
+    "arms": {
+     "file": "boss-rail_yard/arms.png",
+     "pivot": [
+      750,
+      360
+     ],
+     "muzzle": [
+      407.4,
+      403.7
+     ]
+    }
+   }
+  },
+  "boss-office_tower": {
+   "bodies": {
+    "body-aim": {
+     "file": "boss-office_tower/body-aim.png",
+     "shoulder": [
+      564.6,
+      353.0
+     ]
+    }
+   },
+   "arms": {
+    "arms": {
+     "file": "boss-office_tower/arms.png",
+     "pivot": [
+      750,
+      360
+     ],
+     "muzzle": [
+      425.7,
+      398.1
+     ]
+    }
+   }
+  },
+  "boss-grand_hotel": {
+   "bodies": {
+    "body-aim": {
+     "file": "boss-grand_hotel/body-aim.png",
+     "shoulder": [
+      547.4,
+      337.2
+     ]
+    }
+   },
+   "arms": {
+    "arms": {
+     "file": "boss-grand_hotel/arms.png",
+     "pivot": [
+      750,
+      360
+     ],
+     "muzzle": [
+      485.4,
+      413.2
+     ]
+    }
+   }
+  },
+  "hero-dockyard": {
+   "bodies": {
+    "body-idle": {
+     "file": "hero-dockyard/body-idle.png",
+     "shoulder": [
+      445.9,
+      418.3
+     ]
+    },
+    "body-jump": {
+     "file": "hero-dockyard/body-jump.png",
+     "shoulder": [
+      440.7,
+      415.4
+     ]
+    },
+    "body-fall": {
+     "file": "hero-dockyard/body-fall.png",
+     "shoulder": [
+      458.8,
+      441.2
+     ]
+    },
+    "body-crouch-aim": {
+     "file": "hero-dockyard/body-crouch-aim.png",
+     "shoulder": [
+      410.0,
+      466.9
+     ]
+    },
+    "body-duck": {
+     "file": "hero-dockyard/body-duck.png",
+     "shoulder": [
+      406.4,
+      461.2
+     ]
+    },
+    "body-run-1": {
+     "file": "hero-dockyard/body-run-1.png",
+     "shoulder": [
+      413.9,
+      395.4
+     ]
+    },
+    "body-run-2": {
+     "file": "hero-dockyard/body-run-2.png",
+     "shoulder": [
+      419.5,
+      389.7
+     ]
+    },
+    "body-run-3": {
+     "file": "hero-dockyard/body-run-3.png",
+     "shoulder": [
+      413.9,
+      385.4
+     ]
+    },
+    "body-run-4": {
+     "file": "hero-dockyard/body-run-4.png",
+     "shoulder": [
+      413.9,
+      395.4
+     ]
+    },
+    "body-run-5": {
+     "file": "hero-dockyard/body-run-5.png",
+     "shoulder": [
+      419.5,
+      389.7
+     ]
+    },
+    "body-run-6": {
+     "file": "hero-dockyard/body-run-6.png",
+     "shoulder": [
+      413.9,
+      385.4
+     ]
+    }
+   },
+   "arms": {
+    "arms-blaster": {
+     "file": "hero-dockyard/arms-blaster.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      521.4,
+      370.5
+     ]
+    },
+    "arms-rapid": {
+     "file": "hero-dockyard/arms-rapid.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      528.7,
+      370.5
+     ]
+    },
+    "arms-scatter": {
+     "file": "hero-dockyard/arms-scatter.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      517.0,
+      357.1
+     ]
+    },
+    "arms-longshot": {
+     "file": "hero-dockyard/arms-longshot.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      563.4,
+      361.7
+     ]
+    },
+    "arms-boomer": {
+     "file": "hero-dockyard/arms-boomer.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      521.0,
+      368.5
+     ]
+    }
+   }
+  },
+  "hero-jungle": {
+   "bodies": {
+    "body-idle": {
+     "file": "hero-jungle/body-idle.png",
+     "shoulder": [
+      446.6,
+      418.3
+     ]
+    },
+    "body-jump": {
+     "file": "hero-jungle/body-jump.png",
+     "shoulder": [
+      441.5,
+      415.4
+     ]
+    },
+    "body-fall": {
+     "file": "hero-jungle/body-fall.png",
+     "shoulder": [
+      459.8,
+      441.2
+     ]
+    },
+    "body-crouch-aim": {
+     "file": "hero-jungle/body-crouch-aim.png",
+     "shoulder": [
+      410.5,
+      468.4
+     ]
+    },
+    "body-duck": {
+     "file": "hero-jungle/body-duck.png",
+     "shoulder": [
+      407.7,
+      461.2
+     ]
+    },
+    "body-run-1": {
+     "file": "hero-jungle/body-run-1.png",
+     "shoulder": [
+      415.0,
+      395.4
+     ]
+    },
+    "body-run-2": {
+     "file": "hero-jungle/body-run-2.png",
+     "shoulder": [
+      420.8,
+      389.7
+     ]
+    },
+    "body-run-3": {
+     "file": "hero-jungle/body-run-3.png",
+     "shoulder": [
+      415.0,
+      385.4
+     ]
+    },
+    "body-run-4": {
+     "file": "hero-jungle/body-run-4.png",
+     "shoulder": [
+      415.0,
+      395.4
+     ]
+    },
+    "body-run-5": {
+     "file": "hero-jungle/body-run-5.png",
+     "shoulder": [
+      420.8,
+      389.7
+     ]
+    },
+    "body-run-6": {
+     "file": "hero-jungle/body-run-6.png",
+     "shoulder": [
+      415.0,
+      385.4
+     ]
+    }
+   },
+   "arms": {
+    "arms-blaster": {
+     "file": "hero-jungle/arms-blaster.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      521.4,
+      370.5
+     ]
+    },
+    "arms-rapid": {
+     "file": "hero-jungle/arms-rapid.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      528.7,
+      370.5
+     ]
+    },
+    "arms-scatter": {
+     "file": "hero-jungle/arms-scatter.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      517.0,
+      357.1
+     ]
+    },
+    "arms-longshot": {
+     "file": "hero-jungle/arms-longshot.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      563.4,
+      361.7
+     ]
+    },
+    "arms-boomer": {
+     "file": "hero-jungle/arms-boomer.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      521.0,
+      368.5
+     ]
+    }
+   }
+  },
+  "hero-desert": {
+   "bodies": {
+    "body-idle": {
+     "file": "hero-desert/body-idle.png",
+     "shoulder": [
+      446.0,
+      418.3
+     ]
+    },
+    "body-jump": {
+     "file": "hero-desert/body-jump.png",
+     "shoulder": [
+      440.8,
+      415.4
+     ]
+    },
+    "body-fall": {
+     "file": "hero-desert/body-fall.png",
+     "shoulder": [
+      458.9,
+      441.2
+     ]
+    },
+    "body-crouch-aim": {
+     "file": "hero-desert/body-crouch-aim.png",
+     "shoulder": [
+      410.0,
+      466.9
+     ]
+    },
+    "body-duck": {
+     "file": "hero-desert/body-duck.png",
+     "shoulder": [
+      406.4,
+      461.2
+     ]
+    },
+    "body-run-1": {
+     "file": "hero-desert/body-run-1.png",
+     "shoulder": [
+      413.9,
+      395.4
+     ]
+    },
+    "body-run-2": {
+     "file": "hero-desert/body-run-2.png",
+     "shoulder": [
+      419.5,
+      389.7
+     ]
+    },
+    "body-run-3": {
+     "file": "hero-desert/body-run-3.png",
+     "shoulder": [
+      413.9,
+      385.4
+     ]
+    },
+    "body-run-4": {
+     "file": "hero-desert/body-run-4.png",
+     "shoulder": [
+      413.9,
+      395.4
+     ]
+    },
+    "body-run-5": {
+     "file": "hero-desert/body-run-5.png",
+     "shoulder": [
+      419.5,
+      389.7
+     ]
+    },
+    "body-run-6": {
+     "file": "hero-desert/body-run-6.png",
+     "shoulder": [
+      413.9,
+      385.4
+     ]
+    }
+   },
+   "arms": {
+    "arms-blaster": {
+     "file": "hero-desert/arms-blaster.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      521.4,
+      370.5
+     ]
+    },
+    "arms-rapid": {
+     "file": "hero-desert/arms-rapid.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      528.7,
+      370.5
+     ]
+    },
+    "arms-scatter": {
+     "file": "hero-desert/arms-scatter.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      517.0,
+      357.1
+     ]
+    },
+    "arms-longshot": {
+     "file": "hero-desert/arms-longshot.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      563.4,
+      361.7
+     ]
+    },
+    "arms-boomer": {
+     "file": "hero-desert/arms-boomer.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      521.0,
+      368.5
+     ]
+    }
+   }
+  },
+  "hero-frozen": {
+   "bodies": {
+    "body-idle": {
+     "file": "hero-frozen/body-idle.png",
+     "shoulder": [
+      451.6,
+      416.9
+     ]
+    },
+    "body-jump": {
+     "file": "hero-frozen/body-jump.png",
+     "shoulder": [
+      446.2,
+      415.4
+     ]
+    },
+    "body-fall": {
+     "file": "hero-frozen/body-fall.png",
+     "shoulder": [
+      464.6,
+      439.8
+     ]
+    },
+    "body-crouch-aim": {
+     "file": "hero-frozen/body-crouch-aim.png",
+     "shoulder": [
+      415.0,
+      466.9
+     ]
+    },
+    "body-duck": {
+     "file": "hero-frozen/body-duck.png",
+     "shoulder": [
+      412.9,
+      461.2
+     ]
+    },
+    "body-run-1": {
+     "file": "hero-frozen/body-run-1.png",
+     "shoulder": [
+      419.8,
+      395.4
+     ]
+    },
+    "body-run-2": {
+     "file": "hero-frozen/body-run-2.png",
+     "shoulder": [
+      425.8,
+      389.7
+     ]
+    },
+    "body-run-3": {
+     "file": "hero-frozen/body-run-3.png",
+     "shoulder": [
+      419.8,
+      385.4
+     ]
+    },
+    "body-run-4": {
+     "file": "hero-frozen/body-run-4.png",
+     "shoulder": [
+      419.8,
+      395.4
+     ]
+    },
+    "body-run-5": {
+     "file": "hero-frozen/body-run-5.png",
+     "shoulder": [
+      425.8,
+      389.7
+     ]
+    },
+    "body-run-6": {
+     "file": "hero-frozen/body-run-6.png",
+     "shoulder": [
+      419.8,
+      385.4
+     ]
+    }
+   },
+   "arms": {
+    "arms-blaster": {
+     "file": "hero-frozen/arms-blaster.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      521.4,
+      370.5
+     ]
+    },
+    "arms-rapid": {
+     "file": "hero-frozen/arms-rapid.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      528.7,
+      370.5
+     ]
+    },
+    "arms-scatter": {
+     "file": "hero-frozen/arms-scatter.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      517.0,
+      357.1
+     ]
+    },
+    "arms-longshot": {
+     "file": "hero-frozen/arms-longshot.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      563.4,
+      361.7
+     ]
+    },
+    "arms-boomer": {
+     "file": "hero-frozen/arms-boomer.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      521.0,
+      368.5
+     ]
+    }
+   }
+  },
+  "hero-pirate": {
+   "bodies": {
+    "body-idle": {
+     "file": "hero-pirate/body-idle.png",
+     "shoulder": [
+      455.9,
+      416.9
+     ]
+    },
+    "body-jump": {
+     "file": "hero-pirate/body-jump.png",
+     "shoulder": [
+      450.5,
+      415.4
+     ]
+    },
+    "body-fall": {
+     "file": "hero-pirate/body-fall.png",
+     "shoulder": [
+      468.4,
+      439.8
+     ]
+    },
+    "body-crouch-aim": {
+     "file": "hero-pirate/body-crouch-aim.png",
+     "shoulder": [
+      420.8,
+      465.5
+     ]
+    },
+    "body-duck": {
+     "file": "hero-pirate/body-duck.png",
+     "shoulder": [
+      417.8,
+      461.2
+     ]
+    },
+    "body-run-1": {
+     "file": "hero-pirate/body-run-1.png",
+     "shoulder": [
+      425.0,
+      395.4
+     ]
+    },
+    "body-run-2": {
+     "file": "hero-pirate/body-run-2.png",
+     "shoulder": [
+      430.8,
+      389.7
+     ]
+    },
+    "body-run-3": {
+     "file": "hero-pirate/body-run-3.png",
+     "shoulder": [
+      425.0,
+      385.4
+     ]
+    },
+    "body-run-4": {
+     "file": "hero-pirate/body-run-4.png",
+     "shoulder": [
+      425.0,
+      395.4
+     ]
+    },
+    "body-run-5": {
+     "file": "hero-pirate/body-run-5.png",
+     "shoulder": [
+      430.8,
+      389.7
+     ]
+    },
+    "body-run-6": {
+     "file": "hero-pirate/body-run-6.png",
+     "shoulder": [
+      425.0,
+      385.4
+     ]
+    }
+   },
+   "arms": {
+    "arms-blaster": {
+     "file": "hero-pirate/arms-blaster.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      521.4,
+      370.5
+     ]
+    },
+    "arms-rapid": {
+     "file": "hero-pirate/arms-rapid.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      528.7,
+      370.5
+     ]
+    },
+    "arms-scatter": {
+     "file": "hero-pirate/arms-scatter.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      517.0,
+      357.1
+     ]
+    },
+    "arms-longshot": {
+     "file": "hero-pirate/arms-longshot.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      563.4,
+      361.7
+     ]
+    },
+    "arms-boomer": {
+     "file": "hero-pirate/arms-boomer.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      521.0,
+      368.5
+     ]
+    }
+   }
+  },
+  "hero-ship": {
+   "bodies": {
+    "body-idle": {
+     "file": "hero-ship/body-idle.png",
+     "shoulder": [
+      447.1,
+      416.9
+     ]
+    },
+    "body-jump": {
+     "file": "hero-ship/body-jump.png",
+     "shoulder": [
+      442.1,
+      415.4
+     ]
+    },
+    "body-fall": {
+     "file": "hero-ship/body-fall.png",
+     "shoulder": [
+      460.9,
+      439.8
+     ]
+    },
+    "body-crouch-aim": {
+     "file": "hero-ship/body-crouch-aim.png",
+     "shoulder": [
+      411.2,
+      465.5
+     ]
+    },
+    "body-duck": {
+     "file": "hero-ship/body-duck.png",
+     "shoulder": [
+      408.0,
+      461.2
+     ]
+    },
+    "body-run-1": {
+     "file": "hero-ship/body-run-1.png",
+     "shoulder": [
+      415.4,
+      395.4
+     ]
+    },
+    "body-run-2": {
+     "file": "hero-ship/body-run-2.png",
+     "shoulder": [
+      421.1,
+      389.7
+     ]
+    },
+    "body-run-3": {
+     "file": "hero-ship/body-run-3.png",
+     "shoulder": [
+      415.4,
+      385.4
+     ]
+    },
+    "body-run-4": {
+     "file": "hero-ship/body-run-4.png",
+     "shoulder": [
+      415.4,
+      395.4
+     ]
+    },
+    "body-run-5": {
+     "file": "hero-ship/body-run-5.png",
+     "shoulder": [
+      421.1,
+      389.7
+     ]
+    },
+    "body-run-6": {
+     "file": "hero-ship/body-run-6.png",
+     "shoulder": [
+      415.4,
+      385.4
+     ]
+    }
+   },
+   "arms": {
+    "arms-blaster": {
+     "file": "hero-ship/arms-blaster.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      521.4,
+      370.5
+     ]
+    },
+    "arms-rapid": {
+     "file": "hero-ship/arms-rapid.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      528.7,
+      370.5
+     ]
+    },
+    "arms-scatter": {
+     "file": "hero-ship/arms-scatter.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      517.0,
+      357.1
+     ]
+    },
+    "arms-longshot": {
+     "file": "hero-ship/arms-longshot.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      563.4,
+      361.7
+     ]
+    },
+    "arms-boomer": {
+     "file": "hero-ship/arms-boomer.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      521.0,
+      368.5
+     ]
+    }
+   }
+  },
+  "hero-rail": {
+   "bodies": {
+    "body-idle": {
+     "file": "hero-rail/body-idle.png",
+     "shoulder": [
+      445.4,
+      416.9
+     ]
+    },
+    "body-jump": {
+     "file": "hero-rail/body-jump.png",
+     "shoulder": [
+      440.3,
+      415.4
+     ]
+    },
+    "body-fall": {
+     "file": "hero-rail/body-fall.png",
+     "shoulder": [
+      458.5,
+      441.2
+     ]
+    },
+    "body-crouch-aim": {
+     "file": "hero-rail/body-crouch-aim.png",
+     "shoulder": [
+      409.3,
+      466.9
+     ]
+    },
+    "body-duck": {
+     "file": "hero-rail/body-duck.png",
+     "shoulder": [
+      405.9,
+      461.2
+     ]
+    },
+    "body-run-1": {
+     "file": "hero-rail/body-run-1.png",
+     "shoulder": [
+      413.2,
+      395.4
+     ]
+    },
+    "body-run-2": {
+     "file": "hero-rail/body-run-2.png",
+     "shoulder": [
+      419.1,
+      389.7
+     ]
+    },
+    "body-run-3": {
+     "file": "hero-rail/body-run-3.png",
+     "shoulder": [
+      413.2,
+      385.4
+     ]
+    },
+    "body-run-4": {
+     "file": "hero-rail/body-run-4.png",
+     "shoulder": [
+      413.2,
+      395.4
+     ]
+    },
+    "body-run-5": {
+     "file": "hero-rail/body-run-5.png",
+     "shoulder": [
+      419.1,
+      389.7
+     ]
+    },
+    "body-run-6": {
+     "file": "hero-rail/body-run-6.png",
+     "shoulder": [
+      413.2,
+      385.4
+     ]
+    }
+   },
+   "arms": {
+    "arms-blaster": {
+     "file": "hero-rail/arms-blaster.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      521.4,
+      370.5
+     ]
+    },
+    "arms-rapid": {
+     "file": "hero-rail/arms-rapid.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      528.7,
+      370.5
+     ]
+    },
+    "arms-scatter": {
+     "file": "hero-rail/arms-scatter.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      517.0,
+      357.1
+     ]
+    },
+    "arms-longshot": {
+     "file": "hero-rail/arms-longshot.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      563.4,
+      361.7
+     ]
+    },
+    "arms-boomer": {
+     "file": "hero-rail/arms-boomer.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      521.0,
+      368.5
+     ]
+    }
+   }
+  },
+  "hero-volcano": {
+   "bodies": {
+    "body-idle": {
+     "file": "hero-volcano/body-idle.png",
+     "shoulder": [
+      447.8,
+      416.9
+     ]
+    },
+    "body-jump": {
+     "file": "hero-volcano/body-jump.png",
+     "shoulder": [
+      442.4,
+      415.4
+     ]
+    },
+    "body-fall": {
+     "file": "hero-volcano/body-fall.png",
+     "shoulder": [
+      460.7,
+      439.8
+     ]
+    },
+    "body-crouch-aim": {
+     "file": "hero-volcano/body-crouch-aim.png",
+     "shoulder": [
+      411.2,
+      466.9
+     ]
+    },
+    "body-duck": {
+     "file": "hero-volcano/body-duck.png",
+     "shoulder": [
+      408.5,
+      461.2
+     ]
+    },
+    "body-run-1": {
+     "file": "hero-volcano/body-run-1.png",
+     "shoulder": [
+      415.8,
+      395.4
+     ]
+    },
+    "body-run-2": {
+     "file": "hero-volcano/body-run-2.png",
+     "shoulder": [
+      421.2,
+      389.7
+     ]
+    },
+    "body-run-3": {
+     "file": "hero-volcano/body-run-3.png",
+     "shoulder": [
+      415.8,
+      385.4
+     ]
+    },
+    "body-run-4": {
+     "file": "hero-volcano/body-run-4.png",
+     "shoulder": [
+      415.8,
+      395.4
+     ]
+    },
+    "body-run-5": {
+     "file": "hero-volcano/body-run-5.png",
+     "shoulder": [
+      421.2,
+      389.7
+     ]
+    },
+    "body-run-6": {
+     "file": "hero-volcano/body-run-6.png",
+     "shoulder": [
+      415.8,
+      385.4
+     ]
+    }
+   },
+   "arms": {
+    "arms-blaster": {
+     "file": "hero-volcano/arms-blaster.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      521.4,
+      370.5
+     ]
+    },
+    "arms-rapid": {
+     "file": "hero-volcano/arms-rapid.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      528.7,
+      370.5
+     ]
+    },
+    "arms-scatter": {
+     "file": "hero-volcano/arms-scatter.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      517.0,
+      357.1
+     ]
+    },
+    "arms-longshot": {
+     "file": "hero-volcano/arms-longshot.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      563.4,
+      361.7
+     ]
+    },
+    "arms-boomer": {
+     "file": "hero-volcano/arms-boomer.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      521.0,
+      368.5
+     ]
+    }
+   }
+  },
+  "hero-office": {
+   "bodies": {
+    "body-idle": {
+     "file": "hero-office/body-idle.png",
+     "shoulder": [
+      446.1,
+      418.3
+     ]
+    },
+    "body-jump": {
+     "file": "hero-office/body-jump.png",
+     "shoulder": [
+      440.8,
+      415.4
+     ]
+    },
+    "body-fall": {
+     "file": "hero-office/body-fall.png",
+     "shoulder": [
+      458.9,
+      441.2
+     ]
+    },
+    "body-crouch-aim": {
+     "file": "hero-office/body-crouch-aim.png",
+     "shoulder": [
+      410.1,
+      465.5
+     ]
+    },
+    "body-duck": {
+     "file": "hero-office/body-duck.png",
+     "shoulder": [
+      406.6,
+      461.2
+     ]
+    },
+    "body-run-1": {
+     "file": "hero-office/body-run-1.png",
+     "shoulder": [
+      414.0,
+      395.4
+     ]
+    },
+    "body-run-2": {
+     "file": "hero-office/body-run-2.png",
+     "shoulder": [
+      419.9,
+      389.7
+     ]
+    },
+    "body-run-3": {
+     "file": "hero-office/body-run-3.png",
+     "shoulder": [
+      414.0,
+      385.4
+     ]
+    },
+    "body-run-4": {
+     "file": "hero-office/body-run-4.png",
+     "shoulder": [
+      414.0,
+      395.4
+     ]
+    },
+    "body-run-5": {
+     "file": "hero-office/body-run-5.png",
+     "shoulder": [
+      419.9,
+      389.7
+     ]
+    },
+    "body-run-6": {
+     "file": "hero-office/body-run-6.png",
+     "shoulder": [
+      414.0,
+      385.4
+     ]
+    }
+   },
+   "arms": {
+    "arms-blaster": {
+     "file": "hero-office/arms-blaster.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      521.4,
+      370.5
+     ]
+    },
+    "arms-rapid": {
+     "file": "hero-office/arms-rapid.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      528.7,
+      370.5
+     ]
+    },
+    "arms-scatter": {
+     "file": "hero-office/arms-scatter.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      517.0,
+      357.1
+     ]
+    },
+    "arms-longshot": {
+     "file": "hero-office/arms-longshot.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      563.4,
+      361.7
+     ]
+    },
+    "arms-boomer": {
+     "file": "hero-office/arms-boomer.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      521.0,
+      368.5
+     ]
+    }
+   }
+  },
+  "hero-hotel": {
+   "bodies": {
+    "body-idle": {
+     "file": "hero-hotel/body-idle.png",
+     "shoulder": [
+      446.1,
+      418.3
+     ]
+    },
+    "body-jump": {
+     "file": "hero-hotel/body-jump.png",
+     "shoulder": [
+      440.8,
+      415.4
+     ]
+    },
+    "body-fall": {
+     "file": "hero-hotel/body-fall.png",
+     "shoulder": [
+      459.0,
+      441.2
+     ]
+    },
+    "body-crouch-aim": {
+     "file": "hero-hotel/body-crouch-aim.png",
+     "shoulder": [
+      410.1,
+      465.5
+     ]
+    },
+    "body-duck": {
+     "file": "hero-hotel/body-duck.png",
+     "shoulder": [
+      406.6,
+      461.2
+     ]
+    },
+    "body-run-1": {
+     "file": "hero-hotel/body-run-1.png",
+     "shoulder": [
+      414.0,
+      395.4
+     ]
+    },
+    "body-run-2": {
+     "file": "hero-hotel/body-run-2.png",
+     "shoulder": [
+      419.8,
+      389.7
+     ]
+    },
+    "body-run-3": {
+     "file": "hero-hotel/body-run-3.png",
+     "shoulder": [
+      414.0,
+      385.4
+     ]
+    },
+    "body-run-4": {
+     "file": "hero-hotel/body-run-4.png",
+     "shoulder": [
+      414.0,
+      395.4
+     ]
+    },
+    "body-run-5": {
+     "file": "hero-hotel/body-run-5.png",
+     "shoulder": [
+      419.8,
+      389.7
+     ]
+    },
+    "body-run-6": {
+     "file": "hero-hotel/body-run-6.png",
+     "shoulder": [
+      414.0,
+      385.4
+     ]
+    }
+   },
+   "arms": {
+    "arms-blaster": {
+     "file": "hero-hotel/arms-blaster.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      521.4,
+      370.5
+     ]
+    },
+    "arms-rapid": {
+     "file": "hero-hotel/arms-rapid.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      528.7,
+      370.5
+     ]
+    },
+    "arms-scatter": {
+     "file": "hero-hotel/arms-scatter.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      517.0,
+      357.1
+     ]
+    },
+    "arms-longshot": {
+     "file": "hero-hotel/arms-longshot.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      563.4,
+      361.7
+     ]
+    },
+    "arms-boomer": {
+     "file": "hero-hotel/arms-boomer.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      521.0,
+      368.5
+     ]
+    }
+   }
+  },
+  "hero-hq": {
+   "bodies": {
+    "body-idle": {
+     "file": "hero-hq/body-idle.png",
+     "shoulder": [
+      446.1,
+      416.9
+     ]
+    },
+    "body-jump": {
+     "file": "hero-hq/body-jump.png",
+     "shoulder": [
+      440.8,
+      415.4
+     ]
+    },
+    "body-fall": {
+     "file": "hero-hq/body-fall.png",
+     "shoulder": [
+      459.0,
+      439.8
+     ]
+    },
+    "body-crouch-aim": {
+     "file": "hero-hq/body-crouch-aim.png",
+     "shoulder": [
+      410.1,
+      465.5
+     ]
+    },
+    "body-duck": {
+     "file": "hero-hq/body-duck.png",
+     "shoulder": [
+      406.6,
+      461.2
+     ]
+    },
+    "body-run-1": {
+     "file": "hero-hq/body-run-1.png",
+     "shoulder": [
+      414.0,
+      395.4
+     ]
+    },
+    "body-run-2": {
+     "file": "hero-hq/body-run-2.png",
+     "shoulder": [
+      419.8,
+      389.7
+     ]
+    },
+    "body-run-3": {
+     "file": "hero-hq/body-run-3.png",
+     "shoulder": [
+      414.0,
+      385.4
+     ]
+    },
+    "body-run-4": {
+     "file": "hero-hq/body-run-4.png",
+     "shoulder": [
+      414.0,
+      395.4
+     ]
+    },
+    "body-run-5": {
+     "file": "hero-hq/body-run-5.png",
+     "shoulder": [
+      419.8,
+      389.7
+     ]
+    },
+    "body-run-6": {
+     "file": "hero-hq/body-run-6.png",
+     "shoulder": [
+      414.0,
+      385.4
+     ]
+    }
+   },
+   "arms": {
+    "arms-blaster": {
+     "file": "hero-hq/arms-blaster.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      521.4,
+      370.5
+     ]
+    },
+    "arms-rapid": {
+     "file": "hero-hq/arms-rapid.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      528.7,
+      370.5
+     ]
+    },
+    "arms-scatter": {
+     "file": "hero-hq/arms-scatter.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      517.0,
+      357.1
+     ]
+    },
+    "arms-longshot": {
+     "file": "hero-hq/arms-longshot.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      563.4,
+      361.7
+     ]
+    },
+    "arms-boomer": {
+     "file": "hero-hq/arms-boomer.png",
+     "pivot": [
+      250,
+      360
+     ],
+     "muzzle": [
+      521.0,
+      368.5
+     ]
+    }
+   }
+  }
+ }
+}

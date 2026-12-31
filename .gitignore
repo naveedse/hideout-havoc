@@ -1,0 +1,15 @@
+.DS_Store
+# The code only. Source art, sound and video are large and stay on the Mac.
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/ASSETS-LICENSE.md
+!/game/
+!/design/
+/design/*
+!/design/walkthrough/
+!/design/characters/
+/design/characters/*
+!/design/characters/*.json
+!/design/characters/README.md

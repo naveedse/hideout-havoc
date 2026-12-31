@@ -1,0 +1,4743 @@
+{
+ "pictures": [
+  "boss-back_alley/arms",
+  "boss-back_alley/body-aim",
+  "boss-back_alley/defeated",
+  "boss-back_alley/hit",
+  "boss-back_alley/idle",
+  "boss-back_alley/special",
+  "boss-back_alley/talk",
+  "boss-cargo_ship/arms",
+  "boss-cargo_ship/body-aim",
+  "boss-cargo_ship/defeated",
+  "boss-cargo_ship/hit",
+  "boss-cargo_ship/idle",
+  "boss-cargo_ship/special",
+  "boss-cargo_ship/talk",
+  "boss-desert_fort/arms",
+  "boss-desert_fort/body-aim",
+  "boss-desert_fort/defeated",
+  "boss-desert_fort/hit",
+  "boss-desert_fort/idle",
+  "boss-desert_fort/special",
+  "boss-desert_fort/talk",
+  "boss-dockyard/arms",
+  "boss-dockyard/body-aim",
+  "boss-dockyard/defeated",
+  "boss-dockyard/hit",
+  "boss-dockyard/idle",
+  "boss-dockyard/special",
+  "boss-dockyard/talk",
+  "boss-frozen_outpost/arms",
+  "boss-frozen_outpost/body-aim",
+  "boss-frozen_outpost/defeated",
+  "boss-frozen_outpost/hit",
+  "boss-frozen_outpost/idle",
+  "boss-frozen_outpost/special",
+  "boss-frozen_outpost/talk",
+  "boss-grand_hotel/arms",
+  "boss-grand_hotel/body-aim",
+  "boss-grand_hotel/defeated",
+  "boss-grand_hotel/hit",
+  "boss-grand_hotel/idle",
+  "boss-grand_hotel/special",
+  "boss-grand_hotel/talk",
+  "boss-jungle_camp/arms",
+  "boss-jungle_camp/body-aim",
+  "boss-jungle_camp/defeated",
+  "boss-jungle_camp/hit",
+  "boss-jungle_camp/idle",
+  "boss-jungle_camp/special",
+  "boss-jungle_camp/talk",
+  "boss-office_tower/arms",
+  "boss-office_tower/body-aim",
+  "boss-office_tower/defeated",
+  "boss-office_tower/hit",
+  "boss-office_tower/idle",
+  "boss-office_tower/special",
+  "boss-office_tower/talk",
+  "boss-pirate_cove/arms",
+  "boss-pirate_cove/body-aim",
+  "boss-pirate_cove/defeated",
+  "boss-pirate_cove/hit",
+  "boss-pirate_cove/idle",
+  "boss-pirate_cove/special",
+  "boss-pirate_cove/talk",
+  "boss-rail_yard/arms",
+  "boss-rail_yard/body-aim",
+  "boss-rail_yard/defeated",
+  "boss-rail_yard/hit",
+  "boss-rail_yard/idle",
+  "boss-rail_yard/special",
+  "boss-rail_yard/talk",
+  "boss-volcano_base/arms",
+  "boss-volcano_base/body-aim",
+  "boss-volcano_base/defeated",
+  "boss-volcano_base/hit",
+  "boss-volcano_base/idle",
+  "boss-volcano_base/special",
+  "boss-volcano_base/talk",
+  "companion/cheer",
+  "companion/command",
+  "companion/idle",
+  "companion/run-1",
+  "companion/run-2",
+  "companion/run-3",
+  "companion/run-4",
+  "companion/wave",
+  "gunner-desert/alert",
+  "gunner-desert/arms",
+  "gunner-desert/body-aim",
+  "gunner-desert/defeated",
+  "gunner-desert/hide",
+  "gunner-desert/hit",
+  "gunner-frozen/alert",
+  "gunner-frozen/arms",
+  "gunner-frozen/body-aim",
+  "gunner-frozen/defeated",
+  "gunner-frozen/hide",
+  "gunner-frozen/hit",
+  "gunner-hotel/alert",
+  "gunner-hotel/arms",
+  "gunner-hotel/body-aim",
+  "gunner-hotel/defeated",
+  "gunner-hotel/hide",
+  "gunner-hotel/hit",
+  "gunner-hq/alert",
+  "gunner-hq/arms",
+  "gunner-hq/body-aim",
+  "gunner-hq/defeated",
+  "gunner-hq/hide",
+  "gunner-hq/hit",
+  "gunner-jungle/alert",
+  "gunner-jungle/arms",
+  "gunner-jungle/body-aim",
+  "gunner-jungle/defeated",
+  "gunner-jungle/hide",
+  "gunner-jungle/hit",
+  "gunner-office/alert",
+  "gunner-office/arms",
+  "gunner-office/body-aim",
+  "gunner-office/defeated",
+  "gunner-office/hide",
+  "gunner-office/hit",
+  "gunner-pirate/alert",
+  "gunner-pirate/arms",
+  "gunner-pirate/body-aim",
+  "gunner-pirate/defeated",
+  "gunner-pirate/hide",
+  "gunner-pirate/hit",
+  "gunner-rail/alert",
+  "gunner-rail/arms",
+  "gunner-rail/body-aim",
+  "gunner-rail/defeated",
+  "gunner-rail/hide",
+  "gunner-rail/hit",
+  "gunner-ship/alert",
+  "gunner-ship/arms",
+  "gunner-ship/body-aim",
+  "gunner-ship/defeated",
+  "gunner-ship/hide",
+  "gunner-ship/hit",
+  "gunner-volcano/alert",
+  "gunner-volcano/arms",
+  "gunner-volcano/body-aim",
+  "gunner-volcano/defeated",
+  "gunner-volcano/hide",
+  "gunner-volcano/hit",
+  "gunner/aim",
+  "gunner/alert",
+  "gunner/arms",
+  "gunner/body-aim",
+  "gunner/defeated",
+  "gunner/fire",
+  "gunner/hide",
+  "gunner/hit",
+  "heavy/aim",
+  "heavy/arms",
+  "heavy/body-aim",
+  "heavy/defeated",
+  "heavy/fire",
+  "heavy/hit",
+  "heavy/idle",
+  "heavy/roar",
+  "heavy/talk",
+  "heavy/walk",
+  "hero-desert/aim",
+  "hero-desert/aim-up",
+  "hero-desert/arms-blaster",
+  "hero-desert/arms-boomer",
+  "hero-desert/arms-longshot",
+  "hero-desert/arms-rapid",
+  "hero-desert/arms-scatter",
+  "hero-desert/body-crouch-aim",
+  "hero-desert/body-duck",
+  "hero-desert/body-fall",
+  "hero-desert/body-idle",
+  "hero-desert/body-jump",
+  "hero-desert/body-run-1",
+  "hero-desert/body-run-2",
+  "hero-desert/body-run-3",
+  "hero-desert/body-run-4",
+  "hero-desert/body-run-5",
+  "hero-desert/body-run-6",
+  "hero-desert/cheer",
+  "hero-desert/climb-1",
+  "hero-desert/climb-2",
+  "hero-desert/crouch-aim",
+  "hero-desert/dance-1",
+  "hero-desert/dance-2",
+  "hero-desert/dance-3",
+  "hero-desert/dance-4",
+  "hero-desert/dance-5",
+  "hero-desert/dance-6",
+  "hero-desert/defeated",
+  "hero-desert/duck",
+  "hero-desert/fall",
+  "hero-desert/hit",
+  "hero-desert/idle",
+  "hero-desert/jump-peak",
+  "hero-desert/jump-up",
+  "hero-desert/pull-up",
+  "hero-desert/reload",
+  "hero-desert/run-1",
+  "hero-desert/run-2",
+  "hero-desert/run-3",
+  "hero-desert/run-4",
+  "hero-desert/run-5",
+  "hero-desert/run-6",
+  "hero-dockyard/aim",
+  "hero-dockyard/aim-up",
+  "hero-dockyard/arms-blaster",
+  "hero-dockyard/arms-boomer",
+  "hero-dockyard/arms-longshot",
+  "hero-dockyard/arms-rapid",
+  "hero-dockyard/arms-scatter",
+  "hero-dockyard/body-crouch-aim",
+  "hero-dockyard/body-duck",
+  "hero-dockyard/body-fall",
+  "hero-dockyard/body-idle",
+  "hero-dockyard/body-jump",
+  "hero-dockyard/body-run-1",
+  "hero-dockyard/body-run-2",
+  "hero-dockyard/body-run-3",
+  "hero-dockyard/body-run-4",
+  "hero-dockyard/body-run-5",
+  "hero-dockyard/body-run-6",
+  "hero-dockyard/cheer",
+  "hero-dockyard/climb-1",
+  "hero-dockyard/climb-2",
+  "hero-dockyard/crouch-aim",
+  "hero-dockyard/dance-1",
+  "hero-dockyard/dance-2",
+  "hero-dockyard/dance-3",
+  "hero-dockyard/dance-4",
+  "hero-dockyard/dance-5",
+  "hero-dockyard/dance-6",
+  "hero-dockyard/defeated",
+  "hero-dockyard/duck",
+  "hero-dockyard/fall",
+  "hero-dockyard/hit",
+  "hero-dockyard/idle",
+  "hero-dockyard/jump-peak",
+  "hero-dockyard/jump-up",
+  "hero-dockyard/pull-up",
+  "hero-dockyard/reload",
+  "hero-dockyard/run-1",
+  "hero-dockyard/run-2",
+  "hero-dockyard/run-3",
+  "hero-dockyard/run-4",
+  "hero-dockyard/run-5",
+  "hero-dockyard/run-6",
+  "hero-frozen/aim",
+  "hero-frozen/aim-up",
+  "hero-frozen/arms-blaster",
+  "hero-frozen/arms-boomer",
+  "hero-frozen/arms-longshot",
+  "hero-frozen/arms-rapid",
+  "hero-frozen/arms-scatter",
+  "hero-frozen/body-crouch-aim",
+  "hero-frozen/body-duck",
+  "hero-frozen/body-fall",
+  "hero-frozen/body-idle",
+  "hero-frozen/body-jump",
+  "hero-frozen/body-run-1",
+  "hero-frozen/body-run-2",
+  "hero-frozen/body-run-3",
+  "hero-frozen/body-run-4",
+  "hero-frozen/body-run-5",
+  "hero-frozen/body-run-6",
+  "hero-frozen/cheer",
+  "hero-frozen/climb-1",
+  "hero-frozen/climb-2",
+  "hero-frozen/crouch-aim",
+  "hero-frozen/dance-1",
+  "hero-frozen/dance-2",
+  "hero-frozen/dance-3",
+  "hero-frozen/dance-4",
+  "hero-frozen/dance-5",
+  "hero-frozen/dance-6",
+  "hero-frozen/defeated",
+  "hero-frozen/duck",
+  "hero-frozen/fall",
+  "hero-frozen/hit",
+  "hero-frozen/idle",
+  "hero-frozen/jump-peak",
+  "hero-frozen/jump-up",
+  "hero-frozen/pull-up",
+  "hero-frozen/reload",
+  "hero-frozen/run-1",
+  "hero-frozen/run-2",
+  "hero-frozen/run-3",
+  "hero-frozen/run-4",
+  "hero-frozen/run-5",
+  "hero-frozen/run-6",
+  "hero-hotel/aim",
+  "hero-hotel/aim-up",
+  "hero-hotel/arms-blaster",
+  "hero-hotel/arms-boomer",
+  "hero-hotel/arms-longshot",
+  "hero-hotel/arms-rapid",
+  "hero-hotel/arms-scatter",
+  "hero-hotel/body-crouch-aim",
+  "hero-hotel/body-duck",
+  "hero-hotel/body-fall",
+  "hero-hotel/body-idle",
+  "hero-hotel/body-jump",
+  "hero-hotel/body-run-1",
+  "hero-hotel/body-run-2",
+  "hero-hotel/body-run-3",
+  "hero-hotel/body-run-4",
+  "hero-hotel/body-run-5",
+  "hero-hotel/body-run-6",
+  "hero-hotel/cheer",
+  "hero-hotel/climb-1",
+  "hero-hotel/climb-2",
+  "hero-hotel/crouch-aim",
+  "hero-hotel/dance-1",
+  "hero-hotel/dance-2",
+  "hero-hotel/dance-3",
+  "hero-hotel/dance-4",
+  "hero-hotel/dance-5",
+  "hero-hotel/dance-6",
+  "hero-hotel/defeated",
+  "hero-hotel/duck",
+  "hero-hotel/fall",
+  "hero-hotel/hit",
+  "hero-hotel/idle",
+  "hero-hotel/jump-peak",
+  "hero-hotel/jump-up",
+  "hero-hotel/pull-up",
+  "hero-hotel/reload",
+  "hero-hotel/run-1",
+  "hero-hotel/run-2",
+  "hero-hotel/run-3",
+  "hero-hotel/run-4",
+  "hero-hotel/run-5",
+  "hero-hotel/run-6",
+  "hero-hq/aim",
+  "hero-hq/aim-up",
+  "hero-hq/arms-blaster",
+  "hero-hq/arms-boomer",
+  "hero-hq/arms-longshot",
+  "hero-hq/arms-rapid",
+  "hero-hq/arms-scatter",
+  "hero-hq/body-crouch-aim",
+  "hero-hq/body-duck",
+  "hero-hq/body-fall",
+  "hero-hq/body-idle",
+  "hero-hq/body-jump",
+  "hero-hq/body-run-1",
+  "hero-hq/body-run-2",
+  "hero-hq/body-run-3",
+  "hero-hq/body-run-4",
+  "hero-hq/body-run-5",
+  "hero-hq/body-run-6",
+  "hero-hq/cheer",
+  "hero-hq/climb-1",
+  "hero-hq/climb-2",
+  "hero-hq/crouch-aim",
+  "hero-hq/dance-1",
+  "hero-hq/dance-2",
+  "hero-hq/dance-3",
+  "hero-hq/dance-4",
+  "hero-hq/dance-5",
+  "hero-hq/dance-6",
+  "hero-hq/defeated",
+  "hero-hq/duck",
+  "hero-hq/fall",
+  "hero-hq/hit",
+  "hero-hq/idle",
+  "hero-hq/jump-peak",
+  "hero-hq/jump-up",
+  "hero-hq/pull-up",
+  "hero-hq/reload",
+  "hero-hq/run-1",
+  "hero-hq/run-2",
+  "hero-hq/run-3",
+  "hero-hq/run-4",
+  "hero-hq/run-5",
+  "hero-hq/run-6",
+  "hero-jungle/aim",
+  "hero-jungle/aim-up",
+  "hero-jungle/arms-blaster",
+  "hero-jungle/arms-boomer",
+  "hero-jungle/arms-longshot",
+  "hero-jungle/arms-rapid",
+  "hero-jungle/arms-scatter",
+  "hero-jungle/body-crouch-aim",
+  "hero-jungle/body-duck",
+  "hero-jungle/body-fall",
+  "hero-jungle/body-idle",
+  "hero-jungle/body-jump",
+  "hero-jungle/body-run-1",
+  "hero-jungle/body-run-2",
+  "hero-jungle/body-run-3",
+  "hero-jungle/body-run-4",
+  "hero-jungle/body-run-5",
+  "hero-jungle/body-run-6",
+  "hero-jungle/cheer",
+  "hero-jungle/climb-1",
+  "hero-jungle/climb-2",
+  "hero-jungle/crouch-aim",
+  "hero-jungle/dance-1",
+  "hero-jungle/dance-2",
+  "hero-jungle/dance-3",
+  "hero-jungle/dance-4",
+  "hero-jungle/dance-5",
+  "hero-jungle/dance-6",
+  "hero-jungle/defeated",
+  "hero-jungle/duck",
+  "hero-jungle/fall",
+  "hero-jungle/hit",
+  "hero-jungle/idle",
+  "hero-jungle/jump-peak",
+  "hero-jungle/jump-up",
+  "hero-jungle/pull-up",
+  "hero-jungle/reload",
+  "hero-jungle/run-1",
+  "hero-jungle/run-2",
+  "hero-jungle/run-3",
+  "hero-jungle/run-4",
+  "hero-jungle/run-5",
+  "hero-jungle/run-6",
+  "hero-office/aim",
+  "hero-office/aim-up",
+  "hero-office/arms-blaster",
+  "hero-office/arms-boomer",
+  "hero-office/arms-longshot",
+  "hero-office/arms-rapid",
+  "hero-office/arms-scatter",
+  "hero-office/body-crouch-aim",
+  "hero-office/body-duck",
+  "hero-office/body-fall",
+  "hero-office/body-idle",
+  "hero-office/body-jump",
+  "hero-office/body-run-1",
+  "hero-office/body-run-2",
+  "hero-office/body-run-3",
+  "hero-office/body-run-4",
+  "hero-office/body-run-5",
+  "hero-office/body-run-6",
+  "hero-office/cheer",
+  "hero-office/climb-1",
+  "hero-office/climb-2",
+  "hero-office/crouch-aim",
+  "hero-office/dance-1",
+  "hero-office/dance-2",
+  "hero-office/dance-3",
+  "hero-office/dance-4",
+  "hero-office/dance-5",
+  "hero-office/dance-6",
+  "hero-office/defeated",
+  "hero-office/duck",
+  "hero-office/fall",
+  "hero-office/hit",
+  "hero-office/idle",
+  "hero-office/jump-peak",
+  "hero-office/jump-up",
+  "hero-office/pull-up",
+  "hero-office/reload",
+  "hero-office/run-1",
+  "hero-office/run-2",
+  "hero-office/run-3",
+  "hero-office/run-4",
+  "hero-office/run-5",
+  "hero-office/run-6",
+  "hero-pirate/aim",
+  "hero-pirate/aim-up",
+  "hero-pirate/arms-blaster",
+  "hero-pirate/arms-boomer",
+  "hero-pirate/arms-longshot",
+  "hero-pirate/arms-rapid",
+  "hero-pirate/arms-scatter",
+  "hero-pirate/body-crouch-aim",
+  "hero-pirate/body-duck",
+  "hero-pirate/body-fall",
+  "hero-pirate/body-idle",
+  "hero-pirate/body-jump",
+  "hero-pirate/body-run-1",
+  "hero-pirate/body-run-2",
+  "hero-pirate/body-run-3",
+  "hero-pirate/body-run-4",
+  "hero-pirate/body-run-5",
+  "hero-pirate/body-run-6",
+  "hero-pirate/cheer",
+  "hero-pirate/climb-1",
+  "hero-pirate/climb-2",
+  "hero-pirate/crouch-aim",
+  "hero-pirate/dance-1",
+  "hero-pirate/dance-2",
+  "hero-pirate/dance-3",
+  "hero-pirate/dance-4",
+  "hero-pirate/dance-5",
+  "hero-pirate/dance-6",
+  "hero-pirate/defeated",
+  "hero-pirate/duck",
+  "hero-pirate/fall",
+  "hero-pirate/hit",
+  "hero-pirate/idle",
+  "hero-pirate/jump-peak",
+  "hero-pirate/jump-up",
+  "hero-pirate/pull-up",
+  "hero-pirate/reload",
+  "hero-pirate/run-1",
+  "hero-pirate/run-2",
+  "hero-pirate/run-3",
+  "hero-pirate/run-4",
+  "hero-pirate/run-5",
+  "hero-pirate/run-6",
+  "hero-rail/aim",
+  "hero-rail/aim-up",
+  "hero-rail/arms-blaster",
+  "hero-rail/arms-boomer",
+  "hero-rail/arms-longshot",
+  "hero-rail/arms-rapid",
+  "hero-rail/arms-scatter",
+  "hero-rail/body-crouch-aim",
+  "hero-rail/body-duck",
+  "hero-rail/body-fall",
+  "hero-rail/body-idle",
+  "hero-rail/body-jump",
+  "hero-rail/body-run-1",
+  "hero-rail/body-run-2",
+  "hero-rail/body-run-3",
+  "hero-rail/body-run-4",
+  "hero-rail/body-run-5",
+  "hero-rail/body-run-6",
+  "hero-rail/cheer",
+  "hero-rail/climb-1",
+  "hero-rail/climb-2",
+  "hero-rail/crouch-aim",
+  "hero-rail/dance-1",
+  "hero-rail/dance-2",
+  "hero-rail/dance-3",
+  "hero-rail/dance-4",
+  "hero-rail/dance-5",
+  "hero-rail/dance-6",
+  "hero-rail/defeated",
+  "hero-rail/duck",
+  "hero-rail/fall",
+  "hero-rail/hit",
+  "hero-rail/idle",
+  "hero-rail/jump-peak",
+  "hero-rail/jump-up",
+  "hero-rail/pull-up",
+  "hero-rail/reload",
+  "hero-rail/run-1",
+  "hero-rail/run-2",
+  "hero-rail/run-3",
+  "hero-rail/run-4",
+  "hero-rail/run-5",
+  "hero-rail/run-6",
+  "hero-ship/aim",
+  "hero-ship/aim-up",
+  "hero-ship/arms-blaster",
+  "hero-ship/arms-boomer",
+  "hero-ship/arms-longshot",
+  "hero-ship/arms-rapid",
+  "hero-ship/arms-scatter",
+  "hero-ship/body-crouch-aim",
+  "hero-ship/body-duck",
+  "hero-ship/body-fall",
+  "hero-ship/body-idle",
+  "hero-ship/body-jump",
+  "hero-ship/body-run-1",
+  "hero-ship/body-run-2",
+  "hero-ship/body-run-3",
+  "hero-ship/body-run-4",
+  "hero-ship/body-run-5",
+  "hero-ship/body-run-6",
+  "hero-ship/cheer",
+  "hero-ship/climb-1",
+  "hero-ship/climb-2",
+  "hero-ship/crouch-aim",
+  "hero-ship/dance-1",
+  "hero-ship/dance-2",
+  "hero-ship/dance-3",
+  "hero-ship/dance-4",
+  "hero-ship/dance-5",
+  "hero-ship/dance-6",
+  "hero-ship/defeated",
+  "hero-ship/duck",
+  "hero-ship/fall",
+  "hero-ship/hit",
+  "hero-ship/idle",
+  "hero-ship/jump-peak",
+  "hero-ship/jump-up",
+  "hero-ship/pull-up",
+  "hero-ship/reload",
+  "hero-ship/run-1",
+  "hero-ship/run-2",
+  "hero-ship/run-3",
+  "hero-ship/run-4",
+  "hero-ship/run-5",
+  "hero-ship/run-6",
+  "hero-volcano/aim",
+  "hero-volcano/aim-up",
+  "hero-volcano/arms-blaster",
+  "hero-volcano/arms-boomer",
+  "hero-volcano/arms-longshot",
+  "hero-volcano/arms-rapid",
+  "hero-volcano/arms-scatter",
+  "hero-volcano/body-crouch-aim",
+  "hero-volcano/body-duck",
+  "hero-volcano/body-fall",
+  "hero-volcano/body-idle",
+  "hero-volcano/body-jump",
+  "hero-volcano/body-run-1",
+  "hero-volcano/body-run-2",
+  "hero-volcano/body-run-3",
+  "hero-volcano/body-run-4",
+  "hero-volcano/body-run-5",
+  "hero-volcano/body-run-6",
+  "hero-volcano/cheer",
+  "hero-volcano/climb-1",
+  "hero-volcano/climb-2",
+  "hero-volcano/crouch-aim",
+  "hero-volcano/dance-1",
+  "hero-volcano/dance-2",
+  "hero-volcano/dance-3",
+  "hero-volcano/dance-4",
+  "hero-volcano/dance-5",
+  "hero-volcano/dance-6",
+  "hero-volcano/defeated",
+  "hero-volcano/duck",
+  "hero-volcano/fall",
+  "hero-volcano/hit",
+  "hero-volcano/idle",
+  "hero-volcano/jump-peak",
+  "hero-volcano/jump-up",
+  "hero-volcano/pull-up",
+  "hero-volcano/reload",
+  "hero-volcano/run-1",
+  "hero-volcano/run-2",
+  "hero-volcano/run-3",
+  "hero-volcano/run-4",
+  "hero-volcano/run-5",
+  "hero-volcano/run-6",
+  "hero/aim",
+  "hero/aim-up",
+  "hero/arms-blaster",
+  "hero/arms-boomer",
+  "hero/arms-longshot",
+  "hero/arms-rapid",
+  "hero/arms-scatter",
+  "hero/body-crouch-aim",
+  "hero/body-duck",
+  "hero/body-fall",
+  "hero/body-idle",
+  "hero/body-jump",
+  "hero/body-run-1",
+  "hero/body-run-2",
+  "hero/body-run-3",
+  "hero/body-run-4",
+  "hero/body-run-5",
+  "hero/body-run-6",
+  "hero/cheer",
+  "hero/climb-1",
+  "hero/climb-2",
+  "hero/crouch-aim",
+  "hero/dance-1",
+  "hero/dance-2",
+  "hero/dance-3",
+  "hero/dance-4",
+  "hero/dance-5",
+  "hero/dance-6",
+  "hero/defeated",
+  "hero/duck",
+  "hero/fall",
+  "hero/hit",
+  "hero/idle",
+  "hero/jump-peak",
+  "hero/jump-up",
+  "hero/pull-up",
+  "hero/reload",
+  "hero/run-1",
+  "hero/run-2",
+  "hero/run-3",
+  "hero/run-4",
+  "hero/run-5",
+  "hero/run-6",
+  "ibu-bubbles/attack",
+  "ibu-bubbles/cheer",
+  "ibu-bubbles/move-1",
+  "ibu-bubbles/move-2",
+  "ibu-bubbles/wave",
+  "ibu-glider/attack",
+  "ibu-glider/cheer",
+  "ibu-glider/move-1",
+  "ibu-glider/move-2",
+  "ibu-glider/wave",
+  "ibu-robot/attack",
+  "ibu-robot/cheer",
+  "ibu-robot/move-1",
+  "ibu-robot/move-2",
+  "ibu-robot/wave",
+  "parrot/attack",
+  "parrot/fly-1",
+  "parrot/fly-2",
+  "parrot/hit",
+  "scout-desert/alert",
+  "scout-desert/arms",
+  "scout-desert/body-aim",
+  "scout-desert/defeated",
+  "scout-desert/hide",
+  "scout-desert/hit",
+  "scout-dockyard/alert",
+  "scout-dockyard/arms",
+  "scout-dockyard/body-aim",
+  "scout-dockyard/defeated",
+  "scout-dockyard/hide",
+  "scout-dockyard/hit",
+  "scout-frozen/alert",
+  "scout-frozen/arms",
+  "scout-frozen/body-aim",
+  "scout-frozen/defeated",
+  "scout-frozen/hide",
+  "scout-frozen/hit",
+  "scout-hotel/alert",
+  "scout-hotel/arms",
+  "scout-hotel/body-aim",
+  "scout-hotel/defeated",
+  "scout-hotel/hide",
+  "scout-hotel/hit",
+  "scout-hq/alert",
+  "scout-hq/arms",
+  "scout-hq/body-aim",
+  "scout-hq/defeated",
+  "scout-hq/hide",
+  "scout-hq/hit",
+  "scout-jungle/alert",
+  "scout-jungle/arms",
+  "scout-jungle/body-aim",
+  "scout-jungle/defeated",
+  "scout-jungle/hide",
+  "scout-jungle/hit",
+  "scout-office/alert",
+  "scout-office/arms",
+  "scout-office/body-aim",
+  "scout-office/defeated",
+  "scout-office/hide",
+  "scout-office/hit",
+  "scout-pirate/alert",
+  "scout-pirate/arms",
+  "scout-pirate/body-aim",
+  "scout-pirate/defeated",
+  "scout-pirate/hide",
+  "scout-pirate/hit",
+  "scout-rail/alert",
+  "scout-rail/arms",
+  "scout-rail/body-aim",
+  "scout-rail/defeated",
+  "scout-rail/hide",
+  "scout-rail/hit",
+  "scout-ship/alert",
+  "scout-ship/arms",
+  "scout-ship/body-aim",
+  "scout-ship/defeated",
+  "scout-ship/hide",
+  "scout-ship/hit",
+  "scout-volcano/alert",
+  "scout-volcano/arms",
+  "scout-volcano/body-aim",
+  "scout-volcano/defeated",
+  "scout-volcano/hide",
+  "scout-volcano/hit",
+  "scout/aim",
+  "scout/alert",
+  "scout/arms",
+  "scout/body-aim",
+  "scout/defeated",
+  "scout/fire",
+  "scout/hide",
+  "scout/hit",
+  "shield-trooper-desert/alert",
+  "shield-trooper-desert/arms",
+  "shield-trooper-desert/body-aim",
+  "shield-trooper-desert/body-aim-broken",
+  "shield-trooper-desert/defeated",
+  "shield-trooper-desert/hide",
+  "shield-trooper-desert/hit",
+  "shield-trooper-desert/shield-broken",
+  "shield-trooper-frozen/alert",
+  "shield-trooper-frozen/arms",
+  "shield-trooper-frozen/body-aim",
+  "shield-trooper-frozen/body-aim-broken",
+  "shield-trooper-frozen/defeated",
+  "shield-trooper-frozen/hide",
+  "shield-trooper-frozen/hit",
+  "shield-trooper-frozen/shield-broken",
+  "shield-trooper-hotel/alert",
+  "shield-trooper-hotel/arms",
+  "shield-trooper-hotel/body-aim",
+  "shield-trooper-hotel/body-aim-broken",
+  "shield-trooper-hotel/defeated",
+  "shield-trooper-hotel/hide",
+  "shield-trooper-hotel/hit",
+  "shield-trooper-hotel/shield-broken",
+  "shield-trooper-hq/alert",
+  "shield-trooper-hq/arms",
+  "shield-trooper-hq/body-aim",
+  "shield-trooper-hq/body-aim-broken",
+  "shield-trooper-hq/defeated",
+  "shield-trooper-hq/hide",
+  "shield-trooper-hq/hit",
+  "shield-trooper-hq/shield-broken",
+  "shield-trooper-office/alert",
+  "shield-trooper-office/arms",
+  "shield-trooper-office/body-aim",
+  "shield-trooper-office/body-aim-broken",
+  "shield-trooper-office/defeated",
+  "shield-trooper-office/hide",
+  "shield-trooper-office/hit",
+  "shield-trooper-office/shield-broken",
+  "shield-trooper-pirate/alert",
+  "shield-trooper-pirate/arms",
+  "shield-trooper-pirate/body-aim",
+  "shield-trooper-pirate/body-aim-broken",
+  "shield-trooper-pirate/defeated",
+  "shield-trooper-pirate/hide",
+  "shield-trooper-pirate/hit",
+  "shield-trooper-pirate/shield-broken",
+  "shield-trooper-rail/alert",
+  "shield-trooper-rail/arms",
+  "shield-trooper-rail/body-aim",
+  "shield-trooper-rail/body-aim-broken",
+  "shield-trooper-rail/defeated",
+  "shield-trooper-rail/hide",
+  "shield-trooper-rail/hit",
+  "shield-trooper-rail/shield-broken",
+  "shield-trooper-ship/alert",
+  "shield-trooper-ship/arms",
+  "shield-trooper-ship/body-aim",
+  "shield-trooper-ship/body-aim-broken",
+  "shield-trooper-ship/defeated",
+  "shield-trooper-ship/hide",
+  "shield-trooper-ship/hit",
+  "shield-trooper-ship/shield-broken",
+  "shield-trooper-volcano/alert",
+  "shield-trooper-volcano/arms",
+  "shield-trooper-volcano/body-aim",
+  "shield-trooper-volcano/body-aim-broken",
+  "shield-trooper-volcano/defeated",
+  "shield-trooper-volcano/hide",
+  "shield-trooper-volcano/hit",
+  "shield-trooper-volcano/shield-broken",
+  "shield-trooper/alert",
+  "shield-trooper/arms",
+  "shield-trooper/body-aim",
+  "shield-trooper/body-aim-broken",
+  "shield-trooper/defeated",
+  "shield-trooper/fire",
+  "shield-trooper/hide",
+  "shield-trooper/hit",
+  "shield-trooper/shield-broken",
+  "sniper-desert/alert",
+  "sniper-desert/arms",
+  "sniper-desert/body-aim",
+  "sniper-desert/defeated",
+  "sniper-desert/hide",
+  "sniper-desert/hit",
+  "sniper-frozen/alert",
+  "sniper-frozen/arms",
+  "sniper-frozen/body-aim",
+  "sniper-frozen/defeated",
+  "sniper-frozen/hide",
+  "sniper-frozen/hit",
+  "sniper-hotel/alert",
+  "sniper-hotel/arms",
+  "sniper-hotel/body-aim",
+  "sniper-hotel/defeated",
+  "sniper-hotel/hide",
+  "sniper-hotel/hit",
+  "sniper-hq/alert",
+  "sniper-hq/arms",
+  "sniper-hq/body-aim",
+  "sniper-hq/defeated",
+  "sniper-hq/hide",
+  "sniper-hq/hit",
+  "sniper-office/alert",
+  "sniper-office/arms",
+  "sniper-office/body-aim",
+  "sniper-office/defeated",
+  "sniper-office/hide",
+  "sniper-office/hit",
+  "sniper-pirate/alert",
+  "sniper-pirate/arms",
+  "sniper-pirate/body-aim",
+  "sniper-pirate/defeated",
+  "sniper-pirate/hide",
+  "sniper-pirate/hit",
+  "sniper-rail/alert",
+  "sniper-rail/arms",
+  "sniper-rail/body-aim",
+  "sniper-rail/defeated",
+  "sniper-rail/hide",
+  "sniper-rail/hit",
+  "sniper-ship/alert",
+  "sniper-ship/arms",
+  "sniper-ship/body-aim",
+  "sniper-ship/defeated",
+  "sniper-ship/hide",
+  "sniper-ship/hit",
+  "sniper-volcano/alert",
+  "sniper-volcano/arms",
+  "sniper-volcano/body-aim",
+  "sniper-volcano/defeated",
+  "sniper-volcano/hide",
+  "sniper-volcano/hit",
+  "sniper/aim",
+  "sniper/alert",
+  "sniper/arms",
+  "sniper/body-aim",
+  "sniper/defeated",
+  "sniper/hide",
+  "sniper/hit",
+  "sniper/kneel-aim",
+  "zay-hoverboard/attack",
+  "zay-hoverboard/cheer",
+  "zay-hoverboard/move-1",
+  "zay-hoverboard/move-2",
+  "zay-hoverboard/wave",
+  "zay-jetpack/attack",
+  "zay-jetpack/cheer",
+  "zay-jetpack/move-1",
+  "zay-jetpack/move-2",
+  "zay-jetpack/wave",
+  "art/attacks/back_alley",
+  "art/attacks/cargo_ship",
+  "art/attacks/dockyard",
+  "art/attacks/enemy_hq",
+  "art/attacks/frozen_outpost",
+  "art/attacks/jungle_camp",
+  "art/attacks/office_tower",
+  "art/attacks/rail_yard",
+  "art/attacks/volcano_base",
+  "art/backgrounds/back_alley",
+  "art/backgrounds/bonus_funfair",
+  "art/backgrounds/bonus_sky",
+  "art/backgrounds/bonus_vault",
+  "art/backgrounds/cargo_ship",
+  "art/backgrounds/desert_fort",
+  "art/backgrounds/dockyard",
+  "art/backgrounds/enemy_hq",
+  "art/backgrounds/frozen_outpost",
+  "art/backgrounds/grand_hotel",
+  "art/backgrounds/jungle_camp",
+  "art/backgrounds/office_tower",
+  "art/backgrounds/pirate_cove",
+  "art/backgrounds/rail_yard",
+  "art/backgrounds/volcano_base",
+  "art/bonus/balloon",
+  "art/bonus/chest_parachute",
+  "art/bonus/gem",
+  "art/bonus/golden_duck",
+  "art/bonus/piggy_bank",
+  "art/bonus/piggy_bank_broken",
+  "art/bonus/pinata",
+  "art/bonus/pinata_broken",
+  "art/bonus/safe",
+  "art/bonus/safe_broken",
+  "art/bonus/target",
+  "art/bonus/target_clown",
+  "art/companion/drone",
+  "art/companion/drone-zap",
+  "art/effects/boom_ball",
+  "art/effects/bubble",
+  "art/effects/jetpack",
+  "art/effects/jetpack_flame",
+  "art/effects/lightning",
+  "art/effects/shockwave",
+  "art/effects/shot_electric",
+  "art/effects/shot_fire",
+  "art/effects/shot_ice",
+  "art/effects/shot_ink",
+  "art/effects/smoke_puff",
+  "art/effects/water_balloon",
+  "art/hideouts/barrels",
+  "art/hideouts/barrels_broken",
+  "art/hideouts/barrels_damaged",
+  "art/hideouts/blast_doors",
+  "art/hideouts/bushes",
+  "art/hideouts/bushes_broken",
+  "art/hideouts/bushes_damaged",
+  "art/hideouts/cannon_walls",
+  "art/hideouts/cargo_nets",
+  "art/hideouts/cargo_nets_broken",
+  "art/hideouts/cargo_nets_damaged",
+  "art/hideouts/coal_carts",
+  "art/hideouts/coal_carts_broken",
+  "art/hideouts/coal_carts_damaged",
+  "art/hideouts/containers",
+  "art/hideouts/cranes",
+  "art/hideouts/crates",
+  "art/hideouts/crates_broken",
+  "art/hideouts/crates_damaged",
+  "art/hideouts/cubicles",
+  "art/hideouts/cubicles_broken",
+  "art/hideouts/cubicles_damaged",
+  "art/hideouts/desks",
+  "art/hideouts/desks_broken",
+  "art/hideouts/desks_damaged",
+  "art/hideouts/dinner_tables",
+  "art/hideouts/dinner_tables_broken",
+  "art/hideouts/dinner_tables_damaged",
+  "art/hideouts/drum",
+  "art/hideouts/drum_hit",
+  "art/hideouts/drum_open",
+  "art/hideouts/dumpsters",
+  "art/hideouts/filing_cabinets",
+  "art/hideouts/freight_cars",
+  "art/hideouts/huts",
+  "art/hideouts/igloos",
+  "art/hideouts/lava_rocks",
+  "art/hideouts/lava_rocks_broken",
+  "art/hideouts/lava_rocks_damaged",
+  "art/hideouts/lifeboats",
+  "art/hideouts/luggage_trolleys",
+  "art/hideouts/luggage_trolleys_broken",
+  "art/hideouts/luggage_trolleys_damaged",
+  "art/hideouts/photocopiers",
+  "art/hideouts/photocopiers_broken",
+  "art/hideouts/photocopiers_damaged",
+  "art/hideouts/pipes",
+  "art/hideouts/reception_desks",
+  "art/hideouts/rowboats",
+  "art/hideouts/rowboats_broken",
+  "art/hideouts/rowboats_damaged",
+  "art/hideouts/ruins",
+  "art/hideouts/ruins_broken",
+  "art/hideouts/ruins_damaged",
+  "art/hideouts/rum_barrels",
+  "art/hideouts/rum_barrels_broken",
+  "art/hideouts/rum_barrels_damaged",
+  "art/hideouts/sandbags",
+  "art/hideouts/sandbags_broken",
+  "art/hideouts/sandbags_damaged",
+  "art/hideouts/ship_funnels",
+  "art/hideouts/signal_boxes",
+  "art/hideouts/snow_walls",
+  "art/hideouts/snow_walls_broken",
+  "art/hideouts/snow_walls_damaged",
+  "art/hideouts/steel_bunkers",
+  "art/hideouts/supply_sleds",
+  "art/hideouts/supply_sleds_broken",
+  "art/hideouts/supply_sleds_damaged",
+  "art/hideouts/trenches",
+  "art/hideouts/vents",
+  "art/hideouts/watchtowers",
+  "art/hideouts/windows",
+  "art/platforms/back_alley",
+  "art/platforms/bonus_funfair",
+  "art/platforms/bonus_sky",
+  "art/platforms/bonus_vault",
+  "art/platforms/cargo_ship",
+  "art/platforms/desert_fort",
+  "art/platforms/dockyard",
+  "art/platforms/enemy_hq",
+  "art/platforms/frozen_outpost",
+  "art/platforms/grand_hotel",
+  "art/platforms/jungle_camp",
+  "art/platforms/office_tower",
+  "art/platforms/pirate_cove",
+  "art/platforms/rail_yard",
+  "art/platforms/volcano_base",
+  "art/ui/author",
+  "art/ui/bullet",
+  "art/ui/chest_closed",
+  "art/ui/chest_open",
+  "art/ui/coin",
+  "art/ui/companion",
+  "art/ui/feather",
+  "art/ui/gun-blaster",
+  "art/ui/gun-boomer",
+  "art/ui/gun-longshot",
+  "art/ui/gun-rapid",
+  "art/ui/gun-scatter",
+  "art/ui/health_pack",
+  "art/ui/heart",
+  "art/ui/ibu",
+  "art/ui/knife",
+  "art/ui/lock",
+  "art/ui/logo",
+  "art/ui/magazine",
+  "art/ui/map-12",
+  "art/ui/power_bomb",
+  "art/ui/power_rounds",
+  "art/ui/star",
+  "art/ui/star_empty",
+  "art/ui/stopwatch",
+  "art/ui/vest",
+  "art/vehicles/vintage_car"
+ ],
+ "packs": {
+  "hero-desert": [
+   9990,
+   9386,
+   4044,
+   4086,
+   3722,
+   4244,
+   3926,
+   8530,
+   8160,
+   8930,
+   8258,
+   8702,
+   9106,
+   8212,
+   9092,
+   9054,
+   8162,
+   9078,
+   12742,
+   8804,
+   8886,
+   9764,
+   11358,
+   11432,
+   12814,
+   12014,
+   11926,
+   12742,
+   10582,
+   9622,
+   9870,
+   11100,
+   10146,
+   10328,
+   10376,
+   8804,
+   10128,
+   10650,
+   9710,
+   10600,
+   10628,
+   9710,
+   10622
+  ],
+  "hero-dockyard": [
+   8858,
+   8250,
+   3758,
+   3838,
+   3478,
+   3984,
+   3620,
+   7638,
+   7312,
+   7924,
+   7376,
+   7634,
+   8118,
+   7410,
+   8164,
+   8080,
+   7378,
+   8176,
+   10524,
+   7590,
+   7652,
+   8660,
+   9242,
+   9192,
+   10438,
+   9830,
+   9696,
+   10524,
+   9252,
+   8606,
+   8854,
+   9132,
+   9048,
+   9108,
+   9082,
+   7590,
+   9000,
+   9462,
+   8718,
+   9408,
+   9442,
+   8690,
+   9414
+  ],
+  "hero-frozen": [
+   9868,
+   9386,
+   4076,
+   4070,
+   3762,
+   4296,
+   3906,
+   8086,
+   7918,
+   8538,
+   7958,
+   8226,
+   8730,
+   7968,
+   8690,
+   8740,
+   7946,
+   8692,
+   12144,
+   8846,
+   8968,
+   9634,
+   10450,
+   10596,
+   12000,
+   11256,
+   11162,
+   12144,
+   10466,
+   9518,
+   9798,
+   10344,
+   10194,
+   10246,
+   10186,
+   8846,
+   10044,
+   10498,
+   9740,
+   10396,
+   10488,
+   9720,
+   10412
+  ],
+  "hero-hotel": [
+   9038,
+   8288,
+   4056,
+   4090,
+   3708,
+   4218,
+   3932,
+   7462,
+   7260,
+   7618,
+   7186,
+   7510,
+   7830,
+   7220,
+   7750,
+   7804,
+   7258,
+   7796,
+   10816,
+   8092,
+   8012,
+   8856,
+   9308,
+   9346,
+   11226,
+   10414,
+   10268,
+   10816,
+   8998,
+   8772,
+   9100,
+   10746,
+   9286,
+   9454,
+   9402,
+   8092,
+   9064,
+   9536,
+   8884,
+   9416,
+   9512,
+   8890,
+   9482
+  ],
+  "hero-hq": [
+   9492,
+   8866,
+   4076,
+   4070,
+   3762,
+   4296,
+   3906,
+   8034,
+   7900,
+   8486,
+   7910,
+   8174,
+   8568,
+   7936,
+   8550,
+   8540,
+   7960,
+   8552,
+   12290,
+   8242,
+   8426,
+   9116,
+   10184,
+   10126,
+   12014,
+   11422,
+   11332,
+   12290,
+   10370,
+   9160,
+   9556,
+   10102,
+   9800,
+   9792,
+   9788,
+   8242,
+   9588,
+   10004,
+   9272,
+   9902,
+   9976,
+   9272,
+   9954
+  ],
+  "hero-jungle": [
+   10700,
+   9908,
+   4076,
+   4070,
+   3762,
+   4296,
+   3906,
+   9020,
+   8532,
+   9178,
+   8724,
+   9152,
+   9452,
+   8596,
+   9486,
+   9446,
+   8556,
+   9500,
+   12978,
+   9326,
+   9484,
+   10532,
+   11160,
+   11260,
+   12576,
+   12248,
+   11998,
+   12978,
+   11194,
+   10114,
+   10288,
+   11118,
+   10756,
+   10896,
+   11038,
+   9326,
+   10778,
+   11290,
+   10318,
+   11252,
+   11270,
+   10312,
+   11278
+  ],
+  "hero-office": [
+   9080,
+   8444,
+   4056,
+   4090,
+   3708,
+   4218,
+   3932,
+   7534,
+   7316,
+   7788,
+   7308,
+   7646,
+   8074,
+   7398,
+   7948,
+   8018,
+   7396,
+   7960,
+   10578,
+   7932,
+   7946,
+   8862,
+   9466,
+   9452,
+   11218,
+   10298,
+   10118,
+   10578,
+   8966,
+   8796,
+   9140,
+   11012,
+   9280,
+   9398,
+   9426,
+   7932,
+   9220,
+   9606,
+   8926,
+   9556,
+   9566,
+   8938,
+   9586
+  ],
+  "hero-pirate": [
+   10186,
+   9668,
+   4044,
+   4086,
+   3722,
+   4244,
+   3926,
+   8396,
+   8028,
+   9068,
+   8478,
+   8808,
+   8884,
+   8094,
+   8818,
+   8866,
+   8092,
+   8880,
+   12212,
+   9344,
+   9524,
+   9766,
+   11324,
+   11356,
+   11642,
+   11826,
+   11782,
+   12212,
+   10898,
+   9564,
+   10258,
+   11314,
+   10444,
+   10624,
+   10604,
+   9344,
+   10400,
+   10554,
+   9708,
+   10508,
+   10522,
+   9704,
+   10514
+  ],
+  "hero-rail": [
+   10134,
+   9368,
+   4076,
+   4070,
+   3762,
+   4296,
+   3906,
+   8496,
+   8178,
+   8926,
+   8416,
+   8762,
+   9062,
+   8286,
+   8992,
+   9050,
+   8302,
+   9028,
+   12612,
+   8626,
+   8738,
+   9814,
+   10672,
+   10668,
+   12314,
+   11632,
+   11574,
+   12612,
+   10734,
+   9648,
+   9992,
+   11070,
+   10372,
+   10464,
+   10446,
+   8626,
+   10276,
+   10682,
+   9716,
+   10534,
+   10646,
+   9756,
+   10584
+  ],
+  "hero-ship": [
+   9304,
+   8560,
+   3758,
+   3838,
+   3478,
+   3984,
+   3620,
+   8004,
+   7772,
+   8366,
+   7784,
+   8172,
+   8496,
+   7874,
+   8468,
+   8482,
+   7858,
+   8496,
+   11332,
+   8352,
+   8544,
+   9024,
+   9740,
+   9804,
+   11018,
+   10446,
+   10352,
+   11332,
+   9850,
+   8986,
+   9332,
+   9750,
+   9514,
+   9640,
+   9592,
+   8352,
+   9382,
+   9808,
+   9094,
+   9778,
+   9794,
+   9076,
+   9788
+  ],
+  "hero-volcano": [
+   10300,
+   9588,
+   4028,
+   4046,
+   3674,
+   4190,
+   3880,
+   8930,
+   8588,
+   9314,
+   8646,
+   9002,
+   9426,
+   8630,
+   9418,
+   9456,
+   8600,
+   9440,
+   12880,
+   8996,
+   9240,
+   10094,
+   11184,
+   11120,
+   12724,
+   12196,
+   12060,
+   12880,
+   10928,
+   9864,
+   10040,
+   10966,
+   10436,
+   10592,
+   10672,
+   8996,
+   10396,
+   10988,
+   10072,
+   10966,
+   10976,
+   9996,
+   10984
+  ]
+ },
+ "voices": [
+  "back_alley-after-1",
+  "back_alley-after-2",
+  "back_alley-before-1",
+  "back_alley-before-2",
+  "back_alley-before-3",
+  "back_alley-before-4",
+  "cargo_ship-after-1",
+  "cargo_ship-after-2",
+  "cargo_ship-before-1",
+  "cargo_ship-before-2",
+  "cargo_ship-before-3",
+  "cargo_ship-before-4",
+  "desert_fort-after-1",
+  "desert_fort-after-2",
+  "desert_fort-before-1",
+  "desert_fort-before-2",
+  "desert_fort-before-3",
+  "desert_fort-before-4",
+  "dockyard-after-1",
+  "dockyard-after-2",
+  "dockyard-before-1",
+  "dockyard-before-2",
+  "dockyard-before-3",
+  "dockyard-before-4",
+  "enemy_hq-after-1",
+  "enemy_hq-after-2",
+  "enemy_hq-before-1",
+  "enemy_hq-before-2",
+  "enemy_hq-before-3",
+  "enemy_hq-before-4",
+  "frozen_outpost-after-1",
+  "frozen_outpost-after-2",
+  "frozen_outpost-before-1",
+  "frozen_outpost-before-2",
+  "frozen_outpost-before-3",
+  "frozen_outpost-before-4",
+  "grand_hotel-after-1",
+  "grand_hotel-after-2",
+  "grand_hotel-before-1",
+  "grand_hotel-before-2",
+  "grand_hotel-before-3",
+  "grand_hotel-before-4",
+  "ibu-arrive",
+  "ibu-hit-1",
+  "ibu-hit-2",
+  "ibu-hit-3",
+  "ibu-hit-4",
+  "ibu-hit-5",
+  "ibu-hit-6",
+  "ibu-leave",
+  "jungle_camp-after-1",
+  "jungle_camp-after-2",
+  "jungle_camp-before-1",
+  "jungle_camp-before-2",
+  "jungle_camp-before-3",
+  "jungle_camp-before-4",
+  "office_tower-after-1",
+  "office_tower-after-2",
+  "office_tower-before-1",
+  "office_tower-before-2",
+  "office_tower-before-3",
+  "office_tower-before-4",
+  "pirate_cove-after-1",
+  "pirate_cove-after-2",
+  "pirate_cove-before-1",
+  "pirate_cove-before-2",
+  "pirate_cove-before-3",
+  "pirate_cove-before-4",
+  "rail_yard-after-1",
+  "rail_yard-after-2",
+  "rail_yard-before-1",
+  "rail_yard-before-2",
+  "rail_yard-before-3",
+  "rail_yard-before-4",
+  "volcano_base-after-1",
+  "volcano_base-after-2",
+  "volcano_base-before-1",
+  "volcano_base-before-2",
+  "volcano_base-before-3",
+  "volcano_base-before-4",
+  "zay-arrive",
+  "zay-bomb-1",
+  "zay-bomb-2",
+  "zay-hit-1",
+  "zay-hit-2",
+  "zay-hit-3",
+  "zay-hit-4",
+  "zay-hit-5",
+  "zay-hit-6",
+  "zay-ibu",
+  "zay-leave"
+ ],
+ "rig": {
+  "canvas": [
+   1000,
+   720
+  ],
+  "ground": [
+   500,
+   690
+  ],
+  "howTo": "Draw the body with its ground point on the floor. Draw the arms over it with 'pivot' placed on the body's 'shoulder', and rotate the arms around that pivot. Arms are drawn level: heroes point right, enemies point left. Shots start at 'muzzle', rotated the same way. All points are pixels on the 1000 x 720 canvas.",
+  "characters": {
+   "hero": {
+    "bodies": {
+     "body-idle": {
+      "file": "hero/body-idle.png",
+      "shoulder": [
+       429.6,
+       441.2
+      ]
+     },
+     "body-crouch-aim": {
+      "file": "hero/body-crouch-aim.png",
+      "shoulder": [
+       420,
+       482.9
+      ]
+     },
+     "body-duck": {
+      "file": "hero/body-duck.png",
+      "shoulder": [
+       411.4,
+       488.9
+      ]
+     },
+     "body-jump": {
+      "file": "hero/body-jump.png",
+      "shoulder": [
+       415,
+       420.1
+      ]
+     },
+     "body-fall": {
+      "file": "hero/body-fall.png",
+      "shoulder": [
+       410.6,
+       408.8
+      ]
+     },
+     "body-run-1": {
+      "file": "hero/body-run-1.png",
+      "shoulder": [
+       423.3,
+       423.6
+      ]
+     },
+     "body-run-2": {
+      "file": "hero/body-run-2.png",
+      "shoulder": [
+       423.1,
+       423.6
+      ]
+     },
+     "body-run-3": {
+      "file": "hero/body-run-3.png",
+      "shoulder": [
+       423.1,
+       423.6
+      ]
+     },
+     "body-run-4": {
+      "file": "hero/body-run-4.png",
+      "shoulder": [
+       423.3,
+       423.6
+      ]
+     },
+     "body-run-5": {
+      "file": "hero/body-run-5.png",
+      "shoulder": [
+       423.1,
+       423.6
+      ]
+     },
+     "body-run-6": {
+      "file": "hero/body-run-6.png",
+      "shoulder": [
+       423.1,
+       423.6
+      ]
+     }
+    },
+    "arms": {
+     "arms-blaster": {
+      "file": "hero/arms-blaster.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       521.4,
+       370.5
+      ]
+     },
+     "arms-rapid": {
+      "file": "hero/arms-rapid.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       528.7,
+       370.5
+      ]
+     },
+     "arms-scatter": {
+      "file": "hero/arms-scatter.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       517,
+       357.1
+      ]
+     },
+     "arms-longshot": {
+      "file": "hero/arms-longshot.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       563.4,
+       361.7
+      ]
+     },
+     "arms-boomer": {
+      "file": "hero/arms-boomer.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       521,
+       368.5
+      ]
+     }
+    }
+   },
+   "scout": {
+    "bodies": {
+     "body-aim": {
+      "file": "scout/body-aim.png",
+      "shoulder": [
+       587.5,
+       383.2
+      ]
+     }
+    },
+    "arms": {
+     "arms": {
+      "file": "scout/arms.png",
+      "pivot": [
+       750,
+       360
+      ],
+      "muzzle": [
+       421,
+       362
+      ]
+     }
+    }
+   },
+   "gunner": {
+    "bodies": {
+     "body-aim": {
+      "file": "gunner/body-aim.png",
+      "shoulder": [
+       626,
+       411.1
+      ]
+     }
+    },
+    "arms": {
+     "arms": {
+      "file": "gunner/arms.png",
+      "pivot": [
+       750,
+       360
+      ],
+      "muzzle": [
+       407,
+       417
+      ]
+     }
+    }
+   },
+   "sniper": {
+    "bodies": {
+     "body-aim": {
+      "file": "sniper/body-aim.png",
+      "shoulder": [
+       580.4,
+       405.3
+      ]
+     }
+    },
+    "arms": {
+     "arms": {
+      "file": "sniper/arms.png",
+      "pivot": [
+       750,
+       360
+      ],
+      "muzzle": [
+       300.6,
+       383.4
+      ]
+     }
+    }
+   },
+   "shield-trooper": {
+    "bodies": {
+     "body-aim": {
+      "file": "shield-trooper/body-aim.png",
+      "shoulder": [
+       664.4,
+       368
+      ]
+     },
+     "body-aim-broken": {
+      "file": "shield-trooper/body-aim-broken.png",
+      "shoulder": [
+       589.1,
+       368
+      ]
+     }
+    },
+    "arms": {
+     "arms": {
+      "file": "shield-trooper/arms.png",
+      "pivot": [
+       750,
+       360
+      ],
+      "muzzle": [
+       464.7,
+       361.8
+      ]
+     }
+    }
+   },
+   "heavy": {
+    "bodies": {
+     "body-aim": {
+      "file": "heavy/body-aim.png",
+      "shoulder": [
+       615.1,
+       308.9
+      ]
+     }
+    },
+    "arms": {
+     "arms": {
+      "file": "heavy/arms.png",
+      "pivot": [
+       750,
+       360
+      ],
+      "muzzle": [
+       391.9,
+       493
+      ]
+     }
+    }
+   },
+   "scout-jungle": {
+    "bodies": {
+     "body-aim": {
+      "file": "scout-jungle/body-aim.png",
+      "shoulder": [
+       562.6,
+       405.4
+      ]
+     }
+    },
+    "arms": {
+     "arms": {
+      "file": "scout-jungle/arms.png",
+      "pivot": [
+       750,
+       360
+      ],
+      "muzzle": [
+       468.4,
+       352.6
+      ]
+     }
+    }
+   },
+   "gunner-jungle": {
+    "bodies": {
+     "body-aim": {
+      "file": "gunner-jungle/body-aim.png",
+      "shoulder": [
+       594.3,
+       378.6
+      ]
+     }
+    },
+    "arms": {
+     "arms": {
+      "file": "gunner-jungle/arms.png",
+      "pivot": [
+       750,
+       360
+      ],
+      "muzzle": [
+       413.3,
+       425.6
+      ]
+     }
+    }
+   },
+   "scout-dockyard": {
+    "bodies": {
+     "body-aim": {
+      "file": "scout-dockyard/body-aim.png",
+      "shoulder": [
+       570.4,
+       398
+      ]
+     }
+    },
+    "arms": {
+     "arms": {
+      "file": "scout-dockyard/arms.png",
+      "pivot": [
+       750,
+       360
+      ],
+      "muzzle": [
+       463.9,
+       354
+      ]
+     }
+    }
+   },
+   "scout-desert": {
+    "bodies": {
+     "body-aim": {
+      "file": "scout-desert/body-aim.png",
+      "shoulder": [
+       577,
+       398
+      ]
+     }
+    },
+    "arms": {
+     "arms": {
+      "file": "scout-desert/arms.png",
+      "pivot": [
+       750,
+       360
+      ],
+      "muzzle": [
+       463.9,
+       354
+      ]
+     }
+    }
+   },
+   "gunner-desert": {
+    "bodies": {
+     "body-aim": {
+      "file": "gunner-desert/body-aim.png",
+      "shoulder": [
+       599.1,
+       381.9
+      ]
+     }
+    },
+    "arms": {
+     "arms": {
+      "file": "gunner-desert/arms.png",
+      "pivot": [
+       750,
+       360
+      ],
+      "muzzle": [
+       414.9,
+       416.8
+      ]
+     }
+    }
+   },
+   "sniper-desert": {
+    "bodies": {
+     "body-aim": {
+      "file": "sniper-desert/body-aim.png",
+      "shoulder": [
+       570.5,
+       398
+      ]
+     }
+    },
+    "arms": {
+     "arms": {
+      "file": "sniper-desert/arms.png",
+      "pivot": [
+       750,
+       360
+      ],
+      "muzzle": [
+       294.1,
+       368.9
+      ]
+     }
+    }
+   },
+   "shield-trooper-desert": {
+    "bodies": {
+     "body-aim": {
+      "file": "shield-trooper-desert/body-aim.png",
+      "shoulder": [
+       662,
+       381.6
+      ]
+     },
+     "body-aim-broken": {
+      "file": "shield-trooper-desert/body-aim-broken.png",
+      "shoulder": [
+       586,
+       383.1
+      ]
+     }
+    },
+    "arms": {
+     "arms": {
+      "file": "shield-trooper-desert/arms.png",
+      "pivot": [
+       750,
+       360
+      ],
+      "muzzle": [
+       437.1,
+       348.1
+      ]
+     }
+    }
+   },
+   "scout-hq": {
+    "bodies": {
+     "body-aim": {
+      "file": "scout-hq/body-aim.png",
+      "shoulder": [
+       574.9,
+       398
+      ]
+     }
+    },
+    "arms": {
+     "arms": {
+      "file": "scout-hq/arms.png",
+      "pivot": [
+       750,
+       360
+      ],
+      "muzzle": [
+       463.9,
+       354
+      ]
+     }
+    }
+   },
+   "gunner-hq": {
+    "bodies": {
+     "body-aim": {
+      "file": "gunner-hq/body-aim.png",
+      "shoulder": [
+       600.7,
+       378.4
+      ]
+     }
+    },
+    "arms": {
+     "arms": {
+      "file": "gunner-hq/arms.png",
+      "pivot": [
+       750,
+       360
+      ],
+      "muzzle": [
+       407.5,
+       427.6
+      ]
+     }
+    }
+   },
+   "sniper-hq": {
+    "bodies": {
+     "body-aim": {
+      "file": "sniper-hq/body-aim.png",
+      "shoulder": [
+       573.3,
+       400.9
+      ]
+     }
+    },
+    "arms": {
+     "arms": {
+      "file": "sniper-hq/arms.png",
+      "pivot": [
+       750,
+       360
+      ],
+      "muzzle": [
+       294.1,
+       368.9
+      ]
+     }
+    }
+   },
+   "shield-trooper-hq": {
+    "bodies": {
+     "body-aim": {
+      "file": "shield-trooper-hq/body-aim.png",
+      "shoulder": [
+       662,
+       380.1
+      ]
+     },
+     "body-aim-broken": {
+      "file": "shield-trooper-hq/body-aim-broken.png",
+      "shoulder": [
+       586,
+       383.1
+      ]
+     }
+    },
+    "arms": {
+     "arms": {
+      "file": "shield-trooper-hq/arms.png",
+      "pivot": [
+       750,
+       360
+      ],
+      "muzzle": [
+       437.1,
+       348.1
+      ]
+     }
+    }
+   },
+   "scout-frozen": {
+    "bodies": {
+     "body-aim": {
+      "file": "scout-frozen/body-aim.png",
+      "shoulder": [
+       579.6,
+       398.1
+      ]
+     }
+    },
+    "arms": {
+     "arms": {
+      "file": "scout-frozen/arms.png",
+      "pivot": [
+       750,
+       360
+      ],
+      "muzzle": [
+       444,
+       333.2
+      ]
+     }
+    }
+   },
+   "gunner-frozen": {
+    "bodies": {
+     "body-aim": {
+      "file": "gunner-frozen/body-aim.png",
+      "shoulder": [
+       608,
+       377
+      ]
+     }
+    },
+    "arms": {
+     "arms": {
+      "file": "gunner-frozen/arms.png",
+      "pivot": [
+       750,
+       360
+      ],
+      "muzzle": [
+       403.1,
+       402.3
+      ]
+     }
+    }
+   },
+   "sniper-frozen": {
+    "bodies": {
+     "body-aim": {
+      "file": "sniper-frozen/body-aim.png",
+      "shoulder": [
+       596.4,
+       411.7
+      ]
+     }
+    },
+    "arms": {
+     "arms": {
+      "file": "sniper-frozen/arms.png",
+      "pivot": [
+       750,
+       360
+      ],
+      "muzzle": [
+       311.2,
+       344.4
+      ]
+     }
+    }
+   },
+   "shield-trooper-frozen": {
+    "bodies": {
+     "body-aim": {
+      "file": "shield-trooper-frozen/body-aim.png",
+      "shoulder": [
+       665.7,
+       366.7
+      ]
+     },
+     "body-aim-broken": {
+      "file": "shield-trooper-frozen/body-aim-broken.png",
+      "shoulder": [
+       592.2,
+       365.3
+      ]
+     }
+    },
+    "arms": {
+     "arms": {
+      "file": "shield-trooper-frozen/arms.png",
+      "pivot": [
+       750,
+       360
+      ],
+      "muzzle": [
+       497.9,
+       358.6
+      ]
+     }
+    }
+   },
+   "scout-pirate": {
+    "bodies": {
+     "body-aim": {
+      "file": "scout-pirate/body-aim.png",
+      "shoulder": [
+       565.5,
+       394.2
+      ]
+     }
+    },
+    "arms": {
+     "arms": {
+      "file": "scout-pirate/arms.png",
+      "pivot": [
+       750,
+       360
+      ],
+      "muzzle": [
+       433.9,
+       346.9
+      ]
+     }
+    }
+   },
+   "gunner-pirate": {
+    "bodies": {
+     "body-aim": {
+      "file": "gunner-pirate/body-aim.png",
+      "shoulder": [
+       602.7,
+       371.3
+      ]
+     }
+    },
+    "arms": {
+     "arms": {
+      "file": "gunner-pirate/arms.png",
+      "pivot": [
+       750,
+       360
+      ],
+      "muzzle": [
+       406,
+       402.3
+      ]
+     }
+    }
+   },
+   "sniper-pirate": {
+    "bodies": {
+     "body-aim": {
+      "file": "sniper-pirate/body-aim.png",
+      "shoulder": [
+       557.7,
+       400.6
+      ]
+     }
+    },
+    "arms": {
+     "arms": {
+      "file": "sniper-pirate/arms.png",
+      "pivot": [
+       750,
+       360
+      ],
+      "muzzle": [
+       295,
+       352.8
+      ]
+     }
+    }
+   },
+   "shield-trooper-pirate": {
+    "bodies": {
+     "body-aim": {
+      "file": "shield-trooper-pirate/body-aim.png",
+      "shoulder": [
+       662,
+       381.6
+      ]
+     },
+     "body-aim-broken": {
+      "file": "shield-trooper-pirate/body-aim-broken.png",
+      "shoulder": [
+       586,
+       383.1
+      ]
+     }
+    },
+    "arms": {
+     "arms": {
+      "file": "shield-trooper-pirate/arms.png",
+      "pivot": [
+       750,
+       360
+      ],
+      "muzzle": [
+       437.1,
+       348.1
+      ]
+     }
+    }
+   },
+   "scout-volcano": {
+    "bodies": {
+     "body-aim": {
+      "file": "scout-volcano/body-aim.png",
+      "shoulder": [
+       572.6,
+       391.3
+      ]
+     }
+    },
+    "arms": {
+     "arms": {
+      "file": "scout-volcano/arms.png",
+      "pivot": [
+       750,
+       360
+      ],
+      "muzzle": [
+       429.6,
+       325.2
+      ]
+     }
+    }
+   },
+   "gunner-volcano": {
+    "bodies": {
+     "body-aim": {
+      "file": "gunner-volcano/body-aim.png",
+      "shoulder": [
+       605.5,
+       374
+      ]
+     }
+    },
+    "arms": {
+     "arms": {
+      "file": "gunner-volcano/arms.png",
+      "pivot": [
+       750,
+       360
+      ],
+      "muzzle": [
+       405.4,
+       400
+      ]
+     }
+    }
+   },
+   "sniper-volcano": {
+    "bodies": {
+     "body-aim": {
+      "file": "sniper-volcano/body-aim.png",
+      "shoulder": [
+       573.4,
+       400.9
+      ]
+     }
+    },
+    "arms": {
+     "arms": {
+      "file": "sniper-volcano/arms.png",
+      "pivot": [
+       750,
+       360
+      ],
+      "muzzle": [
+       294.1,
+       368.9
+      ]
+     }
+    }
+   },
+   "shield-trooper-volcano": {
+    "bodies": {
+     "body-aim": {
+      "file": "shield-trooper-volcano/body-aim.png",
+      "shoulder": [
+       666,
+       374.8
+      ]
+     },
+     "body-aim-broken": {
+      "file": "shield-trooper-volcano/body-aim-broken.png",
+      "shoulder": [
+       591.4,
+       374.8
+      ]
+     }
+    },
+    "arms": {
+     "arms": {
+      "file": "shield-trooper-volcano/arms.png",
+      "pivot": [
+       750,
+       360
+      ],
+      "muzzle": [
+       459.9,
+       360
+      ]
+     }
+    }
+   },
+   "scout-ship": {
+    "bodies": {
+     "body-aim": {
+      "file": "scout-ship/body-aim.png",
+      "shoulder": [
+       574.1,
+       399.7
+      ]
+     }
+    },
+    "arms": {
+     "arms": {
+      "file": "scout-ship/arms.png",
+      "pivot": [
+       750,
+       360
+      ],
+      "muzzle": [
+       439.7,
+       332.8
+      ]
+     }
+    }
+   },
+   "gunner-ship": {
+    "bodies": {
+     "body-aim": {
+      "file": "gunner-ship/body-aim.png",
+      "shoulder": [
+       591,
+       375.6
+      ]
+     }
+    },
+    "arms": {
+     "arms": {
+      "file": "gunner-ship/arms.png",
+      "pivot": [
+       750,
+       360
+      ],
+      "muzzle": [
+       407.4,
+       400.9
+      ]
+     }
+    }
+   },
+   "sniper-ship": {
+    "bodies": {
+     "body-aim": {
+      "file": "sniper-ship/body-aim.png",
+      "shoulder": [
+       578.7,
+       404.4
+      ]
+     }
+    },
+    "arms": {
+     "arms": {
+      "file": "sniper-ship/arms.png",
+      "pivot": [
+       750,
+       360
+      ],
+      "muzzle": [
+       301.9,
+       342.6
+      ]
+     }
+    }
+   },
+   "shield-trooper-ship": {
+    "bodies": {
+     "body-aim": {
+      "file": "shield-trooper-ship/body-aim.png",
+      "shoulder": [
+       669.3,
+       380.5
+      ]
+     },
+     "body-aim-broken": {
+      "file": "shield-trooper-ship/body-aim-broken.png",
+      "shoulder": [
+       593.2,
+       389.2
+      ]
+     }
+    },
+    "arms": {
+     "arms": {
+      "file": "shield-trooper-ship/arms.png",
+      "pivot": [
+       750,
+       360
+      ],
+      "muzzle": [
+       484.3,
+       342.5
+      ]
+     }
+    }
+   },
+   "scout-rail": {
+    "bodies": {
+     "body-aim": {
+      "file": "scout-rail/body-aim.png",
+      "shoulder": [
+       579.8,
+       390.7
+      ]
+     }
+    },
+    "arms": {
+     "arms": {
+      "file": "scout-rail/arms.png",
+      "pivot": [
+       750,
+       360
+      ],
+      "muzzle": [
+       446.3,
+       329.3
+      ]
+     }
+    }
+   },
+   "gunner-rail": {
+    "bodies": {
+     "body-aim": {
+      "file": "gunner-rail/body-aim.png",
+      "shoulder": [
+       600.2,
+       375
+      ]
+     }
+    },
+    "arms": {
+     "arms": {
+      "file": "gunner-rail/arms.png",
+      "pivot": [
+       750,
+       360
+      ],
+      "muzzle": [
+       394.4,
+       399.2
+      ]
+     }
+    }
+   },
+   "sniper-rail": {
+    "bodies": {
+     "body-aim": {
+      "file": "sniper-rail/body-aim.png",
+      "shoulder": [
+       584.1,
+       382.6
+      ]
+     }
+    },
+    "arms": {
+     "arms": {
+      "file": "sniper-rail/arms.png",
+      "pivot": [
+       750,
+       360
+      ],
+      "muzzle": [
+       329.8,
+       343.1
+      ]
+     }
+    }
+   },
+   "shield-trooper-rail": {
+    "bodies": {
+     "body-aim": {
+      "file": "shield-trooper-rail/body-aim.png",
+      "shoulder": [
+       666.8,
+       396.2
+      ]
+     },
+     "body-aim-broken": {
+      "file": "shield-trooper-rail/body-aim-broken.png",
+      "shoulder": [
+       593.5,
+       396.2
+      ]
+     }
+    },
+    "arms": {
+     "arms": {
+      "file": "shield-trooper-rail/arms.png",
+      "pivot": [
+       750,
+       360
+      ],
+      "muzzle": [
+       487.9,
+       342.7
+      ]
+     }
+    }
+   },
+   "scout-hotel": {
+    "bodies": {
+     "body-aim": {
+      "file": "scout-hotel/body-aim.png",
+      "shoulder": [
+       573.5,
+       399.1
+      ]
+     }
+    },
+    "arms": {
+     "arms": {
+      "file": "scout-hotel/arms.png",
+      "pivot": [
+       750,
+       360
+      ],
+      "muzzle": [
+       378.5,
+       396
+      ]
+     }
+    }
+   },
+   "gunner-hotel": {
+    "bodies": {
+     "body-aim": {
+      "file": "gunner-hotel/body-aim.png",
+      "shoulder": [
+       584.6,
+       389.2
+      ]
+     }
+    },
+    "arms": {
+     "arms": {
+      "file": "gunner-hotel/arms.png",
+      "pivot": [
+       750,
+       360
+      ],
+      "muzzle": [
+       411.9,
+       393.1
+      ]
+     }
+    }
+   },
+   "sniper-hotel": {
+    "bodies": {
+     "body-aim": {
+      "file": "sniper-hotel/body-aim.png",
+      "shoulder": [
+       580,
+       386.9
+      ]
+     }
+    },
+    "arms": {
+     "arms": {
+      "file": "sniper-hotel/arms.png",
+      "pivot": [
+       750,
+       360
+      ],
+      "muzzle": [
+       329.8,
+       348.7
+      ]
+     }
+    }
+   },
+   "shield-trooper-hotel": {
+    "bodies": {
+     "body-aim": {
+      "file": "shield-trooper-hotel/body-aim.png",
+      "shoulder": [
+       663.9,
+       380.4
+      ]
+     },
+     "body-aim-broken": {
+      "file": "shield-trooper-hotel/body-aim-broken.png",
+      "shoulder": [
+       583.4,
+       379
+      ]
+     }
+    },
+    "arms": {
+     "arms": {
+      "file": "shield-trooper-hotel/arms.png",
+      "pivot": [
+       750,
+       360
+      ],
+      "muzzle": [
+       496.6,
+       339.8
+      ]
+     }
+    }
+   },
+   "scout-office": {
+    "bodies": {
+     "body-aim": {
+      "file": "scout-office/body-aim.png",
+      "shoulder": [
+       572.1,
+       403.4
+      ]
+     }
+    },
+    "arms": {
+     "arms": {
+      "file": "scout-office/arms.png",
+      "pivot": [
+       750,
+       360
+      ],
+      "muzzle": [
+       448.6,
+       321.8
+      ]
+     }
+    }
+   },
+   "gunner-office": {
+    "bodies": {
+     "body-aim": {
+      "file": "gunner-office/body-aim.png",
+      "shoulder": [
+       609.6,
+       382.6
+      ]
+     }
+    },
+    "arms": {
+     "arms": {
+      "file": "gunner-office/arms.png",
+      "pivot": [
+       750,
+       360
+      ],
+      "muzzle": [
+       398.9,
+       409.4
+      ]
+     }
+    }
+   },
+   "sniper-office": {
+    "bodies": {
+     "body-aim": {
+      "file": "sniper-office/body-aim.png",
+      "shoulder": [
+       573.8,
+       379
+      ]
+     }
+    },
+    "arms": {
+     "arms": {
+      "file": "sniper-office/arms.png",
+      "pivot": [
+       750,
+       360
+      ],
+      "muzzle": [
+       323.8,
+       342.7
+      ]
+     }
+    }
+   },
+   "shield-trooper-office": {
+    "bodies": {
+     "body-aim": {
+      "file": "shield-trooper-office/body-aim.png",
+      "shoulder": [
+       659.1,
+       383.4
+      ]
+     },
+     "body-aim-broken": {
+      "file": "shield-trooper-office/body-aim-broken.png",
+      "shoulder": [
+       578.6,
+       389.2
+      ]
+     }
+    },
+    "arms": {
+     "arms": {
+      "file": "shield-trooper-office/arms.png",
+      "pivot": [
+       750,
+       360
+      ],
+      "muzzle": [
+       503.3,
+       349.8
+      ]
+     }
+    }
+   },
+   "boss-back_alley": {
+    "bodies": {
+     "body-aim": {
+      "file": "boss-back_alley/body-aim.png",
+      "shoulder": [
+       560.5,
+       338.9
+      ]
+     }
+    },
+    "arms": {
+     "arms": {
+      "file": "boss-back_alley/arms.png",
+      "pivot": [
+       750,
+       360
+      ],
+      "muzzle": [
+       479.3,
+       419.2
+      ]
+     }
+    }
+   },
+   "boss-dockyard": {
+    "bodies": {
+     "body-aim": {
+      "file": "boss-dockyard/body-aim.png",
+      "shoulder": [
+       591.1,
+       358.7
+      ]
+     }
+    },
+    "arms": {
+     "arms": {
+      "file": "boss-dockyard/arms.png",
+      "pivot": [
+       750,
+       360
+      ],
+      "muzzle": [
+       414.4,
+       393.8
+      ]
+     }
+    }
+   },
+   "boss-jungle_camp": {
+    "bodies": {
+     "body-aim": {
+      "file": "boss-jungle_camp/body-aim.png",
+      "shoulder": [
+       581.6,
+       397.1
+      ]
+     }
+    },
+    "arms": {
+     "arms": {
+      "file": "boss-jungle_camp/arms.png",
+      "pivot": [
+       750,
+       360
+      ],
+      "muzzle": [
+       426.7,
+       390.4
+      ]
+     }
+    }
+   },
+   "boss-desert_fort": {
+    "bodies": {
+     "body-aim": {
+      "file": "boss-desert_fort/body-aim.png",
+      "shoulder": [
+       605.6,
+       314.9
+      ]
+     }
+    },
+    "arms": {
+     "arms": {
+      "file": "boss-desert_fort/arms.png",
+      "pivot": [
+       750,
+       360
+      ],
+      "muzzle": [
+       414.4,
+       393.8
+      ]
+     }
+    }
+   },
+   "boss-frozen_outpost": {
+    "bodies": {
+     "body-aim": {
+      "file": "boss-frozen_outpost/body-aim.png",
+      "shoulder": [
+       613.8,
+       352.5
+      ]
+     }
+    },
+    "arms": {
+     "arms": {
+      "file": "boss-frozen_outpost/arms.png",
+      "pivot": [
+       750,
+       360
+      ],
+      "muzzle": [
+       372.5,
+       420.1
+      ]
+     }
+    }
+   },
+   "boss-pirate_cove": {
+    "bodies": {
+     "body-aim": {
+      "file": "boss-pirate_cove/body-aim.png",
+      "shoulder": [
+       551.8,
+       366.2
+      ]
+     }
+    },
+    "arms": {
+     "arms": {
+      "file": "boss-pirate_cove/arms.png",
+      "pivot": [
+       750,
+       360
+      ],
+      "muzzle": [
+       386.5,
+       401.2
+      ]
+     }
+    }
+   },
+   "boss-volcano_base": {
+    "bodies": {
+     "body-aim": {
+      "file": "boss-volcano_base/body-aim.png",
+      "shoulder": [
+       560.9,
+       400.9
+      ]
+     }
+    },
+    "arms": {
+     "arms": {
+      "file": "boss-volcano_base/arms.png",
+      "pivot": [
+       750,
+       360
+      ],
+      "muzzle": [
+       476.5,
+       393.8
+      ]
+     }
+    }
+   },
+   "boss-cargo_ship": {
+    "bodies": {
+     "body-aim": {
+      "file": "boss-cargo_ship/body-aim.png",
+      "shoulder": [
+       609.5,
+       353
+      ]
+     }
+    },
+    "arms": {
+     "arms": {
+      "file": "boss-cargo_ship/arms.png",
+      "pivot": [
+       750,
+       360
+      ],
+      "muzzle": [
+       415.8,
+       422
+      ]
+     }
+    }
+   },
+   "boss-rail_yard": {
+    "bodies": {
+     "body-aim": {
+      "file": "boss-rail_yard/body-aim.png",
+      "shoulder": [
+       599.2,
+       375.6
+      ]
+     }
+    },
+    "arms": {
+     "arms": {
+      "file": "boss-rail_yard/arms.png",
+      "pivot": [
+       750,
+       360
+      ],
+      "muzzle": [
+       407.4,
+       403.7
+      ]
+     }
+    }
+   },
+   "boss-office_tower": {
+    "bodies": {
+     "body-aim": {
+      "file": "boss-office_tower/body-aim.png",
+      "shoulder": [
+       564.6,
+       353
+      ]
+     }
+    },
+    "arms": {
+     "arms": {
+      "file": "boss-office_tower/arms.png",
+      "pivot": [
+       750,
+       360
+      ],
+      "muzzle": [
+       425.7,
+       398.1
+      ]
+     }
+    }
+   },
+   "boss-grand_hotel": {
+    "bodies": {
+     "body-aim": {
+      "file": "boss-grand_hotel/body-aim.png",
+      "shoulder": [
+       547.4,
+       337.2
+      ]
+     }
+    },
+    "arms": {
+     "arms": {
+      "file": "boss-grand_hotel/arms.png",
+      "pivot": [
+       750,
+       360
+      ],
+      "muzzle": [
+       485.4,
+       413.2
+      ]
+     }
+    }
+   },
+   "hero-dockyard": {
+    "bodies": {
+     "body-idle": {
+      "file": "hero-dockyard/body-idle.png",
+      "shoulder": [
+       445.9,
+       418.3
+      ]
+     },
+     "body-jump": {
+      "file": "hero-dockyard/body-jump.png",
+      "shoulder": [
+       440.7,
+       415.4
+      ]
+     },
+     "body-fall": {
+      "file": "hero-dockyard/body-fall.png",
+      "shoulder": [
+       458.8,
+       441.2
+      ]
+     },
+     "body-crouch-aim": {
+      "file": "hero-dockyard/body-crouch-aim.png",
+      "shoulder": [
+       410,
+       466.9
+      ]
+     },
+     "body-duck": {
+      "file": "hero-dockyard/body-duck.png",
+      "shoulder": [
+       406.4,
+       461.2
+      ]
+     },
+     "body-run-1": {
+      "file": "hero-dockyard/body-run-1.png",
+      "shoulder": [
+       413.9,
+       395.4
+      ]
+     },
+     "body-run-2": {
+      "file": "hero-dockyard/body-run-2.png",
+      "shoulder": [
+       419.5,
+       389.7
+      ]
+     },
+     "body-run-3": {
+      "file": "hero-dockyard/body-run-3.png",
+      "shoulder": [
+       413.9,
+       385.4
+      ]
+     },
+     "body-run-4": {
+      "file": "hero-dockyard/body-run-4.png",
+      "shoulder": [
+       413.9,
+       395.4
+      ]
+     },
+     "body-run-5": {
+      "file": "hero-dockyard/body-run-5.png",
+      "shoulder": [
+       419.5,
+       389.7
+      ]
+     },
+     "body-run-6": {
+      "file": "hero-dockyard/body-run-6.png",
+      "shoulder": [
+       413.9,
+       385.4
+      ]
+     }
+    },
+    "arms": {
+     "arms-blaster": {
+      "file": "hero-dockyard/arms-blaster.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       521.4,
+       370.5
+      ]
+     },
+     "arms-rapid": {
+      "file": "hero-dockyard/arms-rapid.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       528.7,
+       370.5
+      ]
+     },
+     "arms-scatter": {
+      "file": "hero-dockyard/arms-scatter.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       517,
+       357.1
+      ]
+     },
+     "arms-longshot": {
+      "file": "hero-dockyard/arms-longshot.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       563.4,
+       361.7
+      ]
+     },
+     "arms-boomer": {
+      "file": "hero-dockyard/arms-boomer.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       521,
+       368.5
+      ]
+     }
+    }
+   },
+   "hero-jungle": {
+    "bodies": {
+     "body-idle": {
+      "file": "hero-jungle/body-idle.png",
+      "shoulder": [
+       446.6,
+       418.3
+      ]
+     },
+     "body-jump": {
+      "file": "hero-jungle/body-jump.png",
+      "shoulder": [
+       441.5,
+       415.4
+      ]
+     },
+     "body-fall": {
+      "file": "hero-jungle/body-fall.png",
+      "shoulder": [
+       459.8,
+       441.2
+      ]
+     },
+     "body-crouch-aim": {
+      "file": "hero-jungle/body-crouch-aim.png",
+      "shoulder": [
+       410.5,
+       468.4
+      ]
+     },
+     "body-duck": {
+      "file": "hero-jungle/body-duck.png",
+      "shoulder": [
+       407.7,
+       461.2
+      ]
+     },
+     "body-run-1": {
+      "file": "hero-jungle/body-run-1.png",
+      "shoulder": [
+       415,
+       395.4
+      ]
+     },
+     "body-run-2": {
+      "file": "hero-jungle/body-run-2.png",
+      "shoulder": [
+       420.8,
+       389.7
+      ]
+     },
+     "body-run-3": {
+      "file": "hero-jungle/body-run-3.png",
+      "shoulder": [
+       415,
+       385.4
+      ]
+     },
+     "body-run-4": {
+      "file": "hero-jungle/body-run-4.png",
+      "shoulder": [
+       415,
+       395.4
+      ]
+     },
+     "body-run-5": {
+      "file": "hero-jungle/body-run-5.png",
+      "shoulder": [
+       420.8,
+       389.7
+      ]
+     },
+     "body-run-6": {
+      "file": "hero-jungle/body-run-6.png",
+      "shoulder": [
+       415,
+       385.4
+      ]
+     }
+    },
+    "arms": {
+     "arms-blaster": {
+      "file": "hero-jungle/arms-blaster.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       521.4,
+       370.5
+      ]
+     },
+     "arms-rapid": {
+      "file": "hero-jungle/arms-rapid.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       528.7,
+       370.5
+      ]
+     },
+     "arms-scatter": {
+      "file": "hero-jungle/arms-scatter.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       517,
+       357.1
+      ]
+     },
+     "arms-longshot": {
+      "file": "hero-jungle/arms-longshot.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       563.4,
+       361.7
+      ]
+     },
+     "arms-boomer": {
+      "file": "hero-jungle/arms-boomer.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       521,
+       368.5
+      ]
+     }
+    }
+   },
+   "hero-desert": {
+    "bodies": {
+     "body-idle": {
+      "file": "hero-desert/body-idle.png",
+      "shoulder": [
+       446,
+       418.3
+      ]
+     },
+     "body-jump": {
+      "file": "hero-desert/body-jump.png",
+      "shoulder": [
+       440.8,
+       415.4
+      ]
+     },
+     "body-fall": {
+      "file": "hero-desert/body-fall.png",
+      "shoulder": [
+       458.9,
+       441.2
+      ]
+     },
+     "body-crouch-aim": {
+      "file": "hero-desert/body-crouch-aim.png",
+      "shoulder": [
+       410,
+       466.9
+      ]
+     },
+     "body-duck": {
+      "file": "hero-desert/body-duck.png",
+      "shoulder": [
+       406.4,
+       461.2
+      ]
+     },
+     "body-run-1": {
+      "file": "hero-desert/body-run-1.png",
+      "shoulder": [
+       413.9,
+       395.4
+      ]
+     },
+     "body-run-2": {
+      "file": "hero-desert/body-run-2.png",
+      "shoulder": [
+       419.5,
+       389.7
+      ]
+     },
+     "body-run-3": {
+      "file": "hero-desert/body-run-3.png",
+      "shoulder": [
+       413.9,
+       385.4
+      ]
+     },
+     "body-run-4": {
+      "file": "hero-desert/body-run-4.png",
+      "shoulder": [
+       413.9,
+       395.4
+      ]
+     },
+     "body-run-5": {
+      "file": "hero-desert/body-run-5.png",
+      "shoulder": [
+       419.5,
+       389.7
+      ]
+     },
+     "body-run-6": {
+      "file": "hero-desert/body-run-6.png",
+      "shoulder": [
+       413.9,
+       385.4
+      ]
+     }
+    },
+    "arms": {
+     "arms-blaster": {
+      "file": "hero-desert/arms-blaster.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       521.4,
+       370.5
+      ]
+     },
+     "arms-rapid": {
+      "file": "hero-desert/arms-rapid.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       528.7,
+       370.5
+      ]
+     },
+     "arms-scatter": {
+      "file": "hero-desert/arms-scatter.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       517,
+       357.1
+      ]
+     },
+     "arms-longshot": {
+      "file": "hero-desert/arms-longshot.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       563.4,
+       361.7
+      ]
+     },
+     "arms-boomer": {
+      "file": "hero-desert/arms-boomer.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       521,
+       368.5
+      ]
+     }
+    }
+   },
+   "hero-frozen": {
+    "bodies": {
+     "body-idle": {
+      "file": "hero-frozen/body-idle.png",
+      "shoulder": [
+       451.6,
+       416.9
+      ]
+     },
+     "body-jump": {
+      "file": "hero-frozen/body-jump.png",
+      "shoulder": [
+       446.2,
+       415.4
+      ]
+     },
+     "body-fall": {
+      "file": "hero-frozen/body-fall.png",
+      "shoulder": [
+       464.6,
+       439.8
+      ]
+     },
+     "body-crouch-aim": {
+      "file": "hero-frozen/body-crouch-aim.png",
+      "shoulder": [
+       415,
+       466.9
+      ]
+     },
+     "body-duck": {
+      "file": "hero-frozen/body-duck.png",
+      "shoulder": [
+       412.9,
+       461.2
+      ]
+     },
+     "body-run-1": {
+      "file": "hero-frozen/body-run-1.png",
+      "shoulder": [
+       419.8,
+       395.4
+      ]
+     },
+     "body-run-2": {
+      "file": "hero-frozen/body-run-2.png",
+      "shoulder": [
+       425.8,
+       389.7
+      ]
+     },
+     "body-run-3": {
+      "file": "hero-frozen/body-run-3.png",
+      "shoulder": [
+       419.8,
+       385.4
+      ]
+     },
+     "body-run-4": {
+      "file": "hero-frozen/body-run-4.png",
+      "shoulder": [
+       419.8,
+       395.4
+      ]
+     },
+     "body-run-5": {
+      "file": "hero-frozen/body-run-5.png",
+      "shoulder": [
+       425.8,
+       389.7
+      ]
+     },
+     "body-run-6": {
+      "file": "hero-frozen/body-run-6.png",
+      "shoulder": [
+       419.8,
+       385.4
+      ]
+     }
+    },
+    "arms": {
+     "arms-blaster": {
+      "file": "hero-frozen/arms-blaster.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       521.4,
+       370.5
+      ]
+     },
+     "arms-rapid": {
+      "file": "hero-frozen/arms-rapid.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       528.7,
+       370.5
+      ]
+     },
+     "arms-scatter": {
+      "file": "hero-frozen/arms-scatter.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       517,
+       357.1
+      ]
+     },
+     "arms-longshot": {
+      "file": "hero-frozen/arms-longshot.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       563.4,
+       361.7
+      ]
+     },
+     "arms-boomer": {
+      "file": "hero-frozen/arms-boomer.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       521,
+       368.5
+      ]
+     }
+    }
+   },
+   "hero-pirate": {
+    "bodies": {
+     "body-idle": {
+      "file": "hero-pirate/body-idle.png",
+      "shoulder": [
+       455.9,
+       416.9
+      ]
+     },
+     "body-jump": {
+      "file": "hero-pirate/body-jump.png",
+      "shoulder": [
+       450.5,
+       415.4
+      ]
+     },
+     "body-fall": {
+      "file": "hero-pirate/body-fall.png",
+      "shoulder": [
+       468.4,
+       439.8
+      ]
+     },
+     "body-crouch-aim": {
+      "file": "hero-pirate/body-crouch-aim.png",
+      "shoulder": [
+       420.8,
+       465.5
+      ]
+     },
+     "body-duck": {
+      "file": "hero-pirate/body-duck.png",
+      "shoulder": [
+       417.8,
+       461.2
+      ]
+     },
+     "body-run-1": {
+      "file": "hero-pirate/body-run-1.png",
+      "shoulder": [
+       425,
+       395.4
+      ]
+     },
+     "body-run-2": {
+      "file": "hero-pirate/body-run-2.png",
+      "shoulder": [
+       430.8,
+       389.7
+      ]
+     },
+     "body-run-3": {
+      "file": "hero-pirate/body-run-3.png",
+      "shoulder": [
+       425,
+       385.4
+      ]
+     },
+     "body-run-4": {
+      "file": "hero-pirate/body-run-4.png",
+      "shoulder": [
+       425,
+       395.4
+      ]
+     },
+     "body-run-5": {
+      "file": "hero-pirate/body-run-5.png",
+      "shoulder": [
+       430.8,
+       389.7
+      ]
+     },
+     "body-run-6": {
+      "file": "hero-pirate/body-run-6.png",
+      "shoulder": [
+       425,
+       385.4
+      ]
+     }
+    },
+    "arms": {
+     "arms-blaster": {
+      "file": "hero-pirate/arms-blaster.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       521.4,
+       370.5
+      ]
+     },
+     "arms-rapid": {
+      "file": "hero-pirate/arms-rapid.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       528.7,
+       370.5
+      ]
+     },
+     "arms-scatter": {
+      "file": "hero-pirate/arms-scatter.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       517,
+       357.1
+      ]
+     },
+     "arms-longshot": {
+      "file": "hero-pirate/arms-longshot.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       563.4,
+       361.7
+      ]
+     },
+     "arms-boomer": {
+      "file": "hero-pirate/arms-boomer.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       521,
+       368.5
+      ]
+     }
+    }
+   },
+   "hero-ship": {
+    "bodies": {
+     "body-idle": {
+      "file": "hero-ship/body-idle.png",
+      "shoulder": [
+       447.1,
+       416.9
+      ]
+     },
+     "body-jump": {
+      "file": "hero-ship/body-jump.png",
+      "shoulder": [
+       442.1,
+       415.4
+      ]
+     },
+     "body-fall": {
+      "file": "hero-ship/body-fall.png",
+      "shoulder": [
+       460.9,
+       439.8
+      ]
+     },
+     "body-crouch-aim": {
+      "file": "hero-ship/body-crouch-aim.png",
+      "shoulder": [
+       411.2,
+       465.5
+      ]
+     },
+     "body-duck": {
+      "file": "hero-ship/body-duck.png",
+      "shoulder": [
+       408,
+       461.2
+      ]
+     },
+     "body-run-1": {
+      "file": "hero-ship/body-run-1.png",
+      "shoulder": [
+       415.4,
+       395.4
+      ]
+     },
+     "body-run-2": {
+      "file": "hero-ship/body-run-2.png",
+      "shoulder": [
+       421.1,
+       389.7
+      ]
+     },
+     "body-run-3": {
+      "file": "hero-ship/body-run-3.png",
+      "shoulder": [
+       415.4,
+       385.4
+      ]
+     },
+     "body-run-4": {
+      "file": "hero-ship/body-run-4.png",
+      "shoulder": [
+       415.4,
+       395.4
+      ]
+     },
+     "body-run-5": {
+      "file": "hero-ship/body-run-5.png",
+      "shoulder": [
+       421.1,
+       389.7
+      ]
+     },
+     "body-run-6": {
+      "file": "hero-ship/body-run-6.png",
+      "shoulder": [
+       415.4,
+       385.4
+      ]
+     }
+    },
+    "arms": {
+     "arms-blaster": {
+      "file": "hero-ship/arms-blaster.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       521.4,
+       370.5
+      ]
+     },
+     "arms-rapid": {
+      "file": "hero-ship/arms-rapid.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       528.7,
+       370.5
+      ]
+     },
+     "arms-scatter": {
+      "file": "hero-ship/arms-scatter.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       517,
+       357.1
+      ]
+     },
+     "arms-longshot": {
+      "file": "hero-ship/arms-longshot.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       563.4,
+       361.7
+      ]
+     },
+     "arms-boomer": {
+      "file": "hero-ship/arms-boomer.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       521,
+       368.5
+      ]
+     }
+    }
+   },
+   "hero-rail": {
+    "bodies": {
+     "body-idle": {
+      "file": "hero-rail/body-idle.png",
+      "shoulder": [
+       445.4,
+       416.9
+      ]
+     },
+     "body-jump": {
+      "file": "hero-rail/body-jump.png",
+      "shoulder": [
+       440.3,
+       415.4
+      ]
+     },
+     "body-fall": {
+      "file": "hero-rail/body-fall.png",
+      "shoulder": [
+       458.5,
+       441.2
+      ]
+     },
+     "body-crouch-aim": {
+      "file": "hero-rail/body-crouch-aim.png",
+      "shoulder": [
+       409.3,
+       466.9
+      ]
+     },
+     "body-duck": {
+      "file": "hero-rail/body-duck.png",
+      "shoulder": [
+       405.9,
+       461.2
+      ]
+     },
+     "body-run-1": {
+      "file": "hero-rail/body-run-1.png",
+      "shoulder": [
+       413.2,
+       395.4
+      ]
+     },
+     "body-run-2": {
+      "file": "hero-rail/body-run-2.png",
+      "shoulder": [
+       419.1,
+       389.7
+      ]
+     },
+     "body-run-3": {
+      "file": "hero-rail/body-run-3.png",
+      "shoulder": [
+       413.2,
+       385.4
+      ]
+     },
+     "body-run-4": {
+      "file": "hero-rail/body-run-4.png",
+      "shoulder": [
+       413.2,
+       395.4
+      ]
+     },
+     "body-run-5": {
+      "file": "hero-rail/body-run-5.png",
+      "shoulder": [
+       419.1,
+       389.7
+      ]
+     },
+     "body-run-6": {
+      "file": "hero-rail/body-run-6.png",
+      "shoulder": [
+       413.2,
+       385.4
+      ]
+     }
+    },
+    "arms": {
+     "arms-blaster": {
+      "file": "hero-rail/arms-blaster.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       521.4,
+       370.5
+      ]
+     },
+     "arms-rapid": {
+      "file": "hero-rail/arms-rapid.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       528.7,
+       370.5
+      ]
+     },
+     "arms-scatter": {
+      "file": "hero-rail/arms-scatter.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       517,
+       357.1
+      ]
+     },
+     "arms-longshot": {
+      "file": "hero-rail/arms-longshot.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       563.4,
+       361.7
+      ]
+     },
+     "arms-boomer": {
+      "file": "hero-rail/arms-boomer.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       521,
+       368.5
+      ]
+     }
+    }
+   },
+   "hero-volcano": {
+    "bodies": {
+     "body-idle": {
+      "file": "hero-volcano/body-idle.png",
+      "shoulder": [
+       447.8,
+       416.9
+      ]
+     },
+     "body-jump": {
+      "file": "hero-volcano/body-jump.png",
+      "shoulder": [
+       442.4,
+       415.4
+      ]
+     },
+     "body-fall": {
+      "file": "hero-volcano/body-fall.png",
+      "shoulder": [
+       460.7,
+       439.8
+      ]
+     },
+     "body-crouch-aim": {
+      "file": "hero-volcano/body-crouch-aim.png",
+      "shoulder": [
+       411.2,
+       466.9
+      ]
+     },
+     "body-duck": {
+      "file": "hero-volcano/body-duck.png",
+      "shoulder": [
+       408.5,
+       461.2
+      ]
+     },
+     "body-run-1": {
+      "file": "hero-volcano/body-run-1.png",
+      "shoulder": [
+       415.8,
+       395.4
+      ]
+     },
+     "body-run-2": {
+      "file": "hero-volcano/body-run-2.png",
+      "shoulder": [
+       421.2,
+       389.7
+      ]
+     },
+     "body-run-3": {
+      "file": "hero-volcano/body-run-3.png",
+      "shoulder": [
+       415.8,
+       385.4
+      ]
+     },
+     "body-run-4": {
+      "file": "hero-volcano/body-run-4.png",
+      "shoulder": [
+       415.8,
+       395.4
+      ]
+     },
+     "body-run-5": {
+      "file": "hero-volcano/body-run-5.png",
+      "shoulder": [
+       421.2,
+       389.7
+      ]
+     },
+     "body-run-6": {
+      "file": "hero-volcano/body-run-6.png",
+      "shoulder": [
+       415.8,
+       385.4
+      ]
+     }
+    },
+    "arms": {
+     "arms-blaster": {
+      "file": "hero-volcano/arms-blaster.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       521.4,
+       370.5
+      ]
+     },
+     "arms-rapid": {
+      "file": "hero-volcano/arms-rapid.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       528.7,
+       370.5
+      ]
+     },
+     "arms-scatter": {
+      "file": "hero-volcano/arms-scatter.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       517,
+       357.1
+      ]
+     },
+     "arms-longshot": {
+      "file": "hero-volcano/arms-longshot.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       563.4,
+       361.7
+      ]
+     },
+     "arms-boomer": {
+      "file": "hero-volcano/arms-boomer.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       521,
+       368.5
+      ]
+     }
+    }
+   },
+   "hero-office": {
+    "bodies": {
+     "body-idle": {
+      "file": "hero-office/body-idle.png",
+      "shoulder": [
+       446.1,
+       418.3
+      ]
+     },
+     "body-jump": {
+      "file": "hero-office/body-jump.png",
+      "shoulder": [
+       440.8,
+       415.4
+      ]
+     },
+     "body-fall": {
+      "file": "hero-office/body-fall.png",
+      "shoulder": [
+       458.9,
+       441.2
+      ]
+     },
+     "body-crouch-aim": {
+      "file": "hero-office/body-crouch-aim.png",
+      "shoulder": [
+       410.1,
+       465.5
+      ]
+     },
+     "body-duck": {
+      "file": "hero-office/body-duck.png",
+      "shoulder": [
+       406.6,
+       461.2
+      ]
+     },
+     "body-run-1": {
+      "file": "hero-office/body-run-1.png",
+      "shoulder": [
+       414,
+       395.4
+      ]
+     },
+     "body-run-2": {
+      "file": "hero-office/body-run-2.png",
+      "shoulder": [
+       419.9,
+       389.7
+      ]
+     },
+     "body-run-3": {
+      "file": "hero-office/body-run-3.png",
+      "shoulder": [
+       414,
+       385.4
+      ]
+     },
+     "body-run-4": {
+      "file": "hero-office/body-run-4.png",
+      "shoulder": [
+       414,
+       395.4
+      ]
+     },
+     "body-run-5": {
+      "file": "hero-office/body-run-5.png",
+      "shoulder": [
+       419.9,
+       389.7
+      ]
+     },
+     "body-run-6": {
+      "file": "hero-office/body-run-6.png",
+      "shoulder": [
+       414,
+       385.4
+      ]
+     }
+    },
+    "arms": {
+     "arms-blaster": {
+      "file": "hero-office/arms-blaster.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       521.4,
+       370.5
+      ]
+     },
+     "arms-rapid": {
+      "file": "hero-office/arms-rapid.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       528.7,
+       370.5
+      ]
+     },
+     "arms-scatter": {
+      "file": "hero-office/arms-scatter.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       517,
+       357.1
+      ]
+     },
+     "arms-longshot": {
+      "file": "hero-office/arms-longshot.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       563.4,
+       361.7
+      ]
+     },
+     "arms-boomer": {
+      "file": "hero-office/arms-boomer.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       521,
+       368.5
+      ]
+     }
+    }
+   },
+   "hero-hotel": {
+    "bodies": {
+     "body-idle": {
+      "file": "hero-hotel/body-idle.png",
+      "shoulder": [
+       446.1,
+       418.3
+      ]
+     },
+     "body-jump": {
+      "file": "hero-hotel/body-jump.png",
+      "shoulder": [
+       440.8,
+       415.4
+      ]
+     },
+     "body-fall": {
+      "file": "hero-hotel/body-fall.png",
+      "shoulder": [
+       459,
+       441.2
+      ]
+     },
+     "body-crouch-aim": {
+      "file": "hero-hotel/body-crouch-aim.png",
+      "shoulder": [
+       410.1,
+       465.5
+      ]
+     },
+     "body-duck": {
+      "file": "hero-hotel/body-duck.png",
+      "shoulder": [
+       406.6,
+       461.2
+      ]
+     },
+     "body-run-1": {
+      "file": "hero-hotel/body-run-1.png",
+      "shoulder": [
+       414,
+       395.4
+      ]
+     },
+     "body-run-2": {
+      "file": "hero-hotel/body-run-2.png",
+      "shoulder": [
+       419.8,
+       389.7
+      ]
+     },
+     "body-run-3": {
+      "file": "hero-hotel/body-run-3.png",
+      "shoulder": [
+       414,
+       385.4
+      ]
+     },
+     "body-run-4": {
+      "file": "hero-hotel/body-run-4.png",
+      "shoulder": [
+       414,
+       395.4
+      ]
+     },
+     "body-run-5": {
+      "file": "hero-hotel/body-run-5.png",
+      "shoulder": [
+       419.8,
+       389.7
+      ]
+     },
+     "body-run-6": {
+      "file": "hero-hotel/body-run-6.png",
+      "shoulder": [
+       414,
+       385.4
+      ]
+     }
+    },
+    "arms": {
+     "arms-blaster": {
+      "file": "hero-hotel/arms-blaster.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       521.4,
+       370.5
+      ]
+     },
+     "arms-rapid": {
+      "file": "hero-hotel/arms-rapid.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       528.7,
+       370.5
+      ]
+     },
+     "arms-scatter": {
+      "file": "hero-hotel/arms-scatter.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       517,
+       357.1
+      ]
+     },
+     "arms-longshot": {
+      "file": "hero-hotel/arms-longshot.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       563.4,
+       361.7
+      ]
+     },
+     "arms-boomer": {
+      "file": "hero-hotel/arms-boomer.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       521,
+       368.5
+      ]
+     }
+    }
+   },
+   "hero-hq": {
+    "bodies": {
+     "body-idle": {
+      "file": "hero-hq/body-idle.png",
+      "shoulder": [
+       446.1,
+       416.9
+      ]
+     },
+     "body-jump": {
+      "file": "hero-hq/body-jump.png",
+      "shoulder": [
+       440.8,
+       415.4
+      ]
+     },
+     "body-fall": {
+      "file": "hero-hq/body-fall.png",
+      "shoulder": [
+       459,
+       439.8
+      ]
+     },
+     "body-crouch-aim": {
+      "file": "hero-hq/body-crouch-aim.png",
+      "shoulder": [
+       410.1,
+       465.5
+      ]
+     },
+     "body-duck": {
+      "file": "hero-hq/body-duck.png",
+      "shoulder": [
+       406.6,
+       461.2
+      ]
+     },
+     "body-run-1": {
+      "file": "hero-hq/body-run-1.png",
+      "shoulder": [
+       414,
+       395.4
+      ]
+     },
+     "body-run-2": {
+      "file": "hero-hq/body-run-2.png",
+      "shoulder": [
+       419.8,
+       389.7
+      ]
+     },
+     "body-run-3": {
+      "file": "hero-hq/body-run-3.png",
+      "shoulder": [
+       414,
+       385.4
+      ]
+     },
+     "body-run-4": {
+      "file": "hero-hq/body-run-4.png",
+      "shoulder": [
+       414,
+       395.4
+      ]
+     },
+     "body-run-5": {
+      "file": "hero-hq/body-run-5.png",
+      "shoulder": [
+       419.8,
+       389.7
+      ]
+     },
+     "body-run-6": {
+      "file": "hero-hq/body-run-6.png",
+      "shoulder": [
+       414,
+       385.4
+      ]
+     }
+    },
+    "arms": {
+     "arms-blaster": {
+      "file": "hero-hq/arms-blaster.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       521.4,
+       370.5
+      ]
+     },
+     "arms-rapid": {
+      "file": "hero-hq/arms-rapid.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       528.7,
+       370.5
+      ]
+     },
+     "arms-scatter": {
+      "file": "hero-hq/arms-scatter.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       517,
+       357.1
+      ]
+     },
+     "arms-longshot": {
+      "file": "hero-hq/arms-longshot.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       563.4,
+       361.7
+      ]
+     },
+     "arms-boomer": {
+      "file": "hero-hq/arms-boomer.png",
+      "pivot": [
+       250,
+       360
+      ],
+      "muzzle": [
+       521,
+       368.5
+      ]
+     }
+    }
+   }
+  }
+ }
+}

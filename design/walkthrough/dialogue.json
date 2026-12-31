@@ -1,0 +1,458 @@
+{
+  "back_alley": {
+    "boss": "Lidlock",
+    "look": "Tall and lanky, patched green coat, saucepan helmet, a dustbin lid strapped to each arm, one foot on a dustbin ready to roll",
+    "before": [
+      {
+        "who": "boss",
+        "text": "Halt! This alley belongs to Lidlock!",
+        "voice": "back_alley-before-1"
+      },
+      {
+        "who": "hero",
+        "text": "Are you wearing a saucepan?",
+        "voice": "back_alley-before-2"
+      },
+      {
+        "who": "boss",
+        "text": "It's a helmet! Mostly.",
+        "voice": "back_alley-before-3"
+      },
+      {
+        "who": "hero",
+        "text": "Time to take out the trash.",
+        "voice": "back_alley-before-4"
+      }
+    ],
+    "after": [
+      {
+        "who": "boss",
+        "text": "My lids! My beautiful lids!",
+        "voice": "back_alley-after-1"
+      },
+      {
+        "who": "hero",
+        "text": "Bin there, done that.",
+        "voice": "back_alley-after-2"
+      }
+    ]
+  },
+  "dockyard": {
+    "boss": "Foreman Clank",
+    "look": "Wide and strong, yellow hard hat, oil-stained overalls, big gloves, an explosive barrel lifted over one shoulder",
+    "before": [
+      {
+        "who": "boss",
+        "text": "You're not on the delivery list.",
+        "voice": "dockyard-before-1"
+      },
+      {
+        "who": "hero",
+        "text": "I'm a surprise package.",
+        "voice": "dockyard-before-2"
+      },
+      {
+        "who": "boss",
+        "text": "Then I'm sending you back!",
+        "voice": "dockyard-before-3"
+      },
+      {
+        "who": "hero",
+        "text": "Sorry, no returns.",
+        "voice": "dockyard-before-4"
+      }
+    ],
+    "after": [
+      {
+        "who": "boss",
+        "text": "I should have read the label...",
+        "voice": "dockyard-after-1"
+      },
+      {
+        "who": "hero",
+        "text": "Signed, sealed, defeated.",
+        "voice": "dockyard-after-2"
+      }
+    ]
+  },
+  "jungle_camp": {
+    "boss": "General Coconut",
+    "look": "Round and proud, half a coconut shell as a helmet, leafy cape, medals made of bottle tops",
+    "before": [
+      {
+        "who": "boss",
+        "text": "Who dares enter my jungle?",
+        "voice": "jungle_camp-before-1"
+      },
+      {
+        "who": "hero",
+        "text": "Someone with bug spray.",
+        "voice": "jungle_camp-before-2"
+      },
+      {
+        "who": "boss",
+        "text": "Attack! Release the coconuts!",
+        "voice": "jungle_camp-before-3"
+      },
+      {
+        "who": "hero",
+        "text": "Great, I forgot my lunch.",
+        "voice": "jungle_camp-before-4"
+      }
+    ],
+    "after": [
+      {
+        "who": "boss",
+        "text": "Who put a tree there?",
+        "voice": "jungle_camp-after-1"
+      },
+      {
+        "who": "hero",
+        "text": "That was a tough nut to crack.",
+        "voice": "jungle_camp-after-2"
+      }
+    ]
+  },
+  "desert_fort": {
+    "boss": "Baron Dune",
+    "look": "Very tall and broad-shouldered, long dusty coat, brass goggles, huge moustache full of sand, leaning forward ready to charge",
+    "before": [
+      {
+        "who": "boss",
+        "text": "I guard every bit of this sand!",
+        "voice": "desert_fort-before-1"
+      },
+      {
+        "who": "hero",
+        "text": "All of it?",
+        "voice": "desert_fort-before-2"
+      },
+      {
+        "who": "boss",
+        "text": "Every grain! I named them all!",
+        "voice": "desert_fort-before-3"
+      },
+      {
+        "who": "hero",
+        "text": "Then say hi to Sandy for me.",
+        "voice": "desert_fort-before-4"
+      }
+    ],
+    "after": [
+      {
+        "who": "boss",
+        "text": "I've got sand in everything...",
+        "voice": "desert_fort-after-1"
+      },
+      {
+        "who": "hero",
+        "text": "And that's how you win by a grain.",
+        "voice": "desert_fort-after-2"
+      }
+    ]
+  },
+  "frozen_outpost": {
+    "boss": "Commander Brrr",
+    "look": "Huge furry blue coat with only a red nose and frosty goggles showing, icicles on the hood, one mitten shaped like a scoop",
+    "before": [
+      {
+        "who": "boss",
+        "text": "F-f-freeze!",
+        "voice": "frozen_outpost-before-1"
+      },
+      {
+        "who": "hero",
+        "text": "Is that an order or a shiver?",
+        "voice": "frozen_outpost-before-2"
+      },
+      {
+        "who": "boss",
+        "text": "B-b-both!",
+        "voice": "frozen_outpost-before-3"
+      },
+      {
+        "who": "hero",
+        "text": "Somebody get this boss some soup.",
+        "voice": "frozen_outpost-before-4"
+      }
+    ],
+    "after": [
+      {
+        "who": "boss",
+        "text": "At least I'm w-w-warm now.",
+        "voice": "frozen_outpost-after-1"
+      },
+      {
+        "who": "hero",
+        "text": "Ice work, if I say so myself.",
+        "voice": "frozen_outpost-after-2"
+      }
+    ]
+  },
+  "pirate_cove": {
+    "boss": "Captain Squawkbeard",
+    "look": "Big bushy purple beard, oversized feathered hat, long red coat, and a bright green parrot called Biscuit on the shoulder",
+    "before": [
+      {
+        "who": "boss",
+        "text": "Arr! Hand over your treasure!",
+        "voice": "pirate_cove-before-1"
+      },
+      {
+        "who": "hero",
+        "text": "I have two coins and a sandwich.",
+        "voice": "pirate_cove-before-2"
+      },
+      {
+        "who": "boss",
+        "text": "Biscuit, get that sandwich!",
+        "voice": "pirate_cove-before-3"
+      },
+      {
+        "who": "hero",
+        "text": "Your parrot is called Biscuit?",
+        "voice": "pirate_cove-before-4"
+      }
+    ],
+    "after": [
+      {
+        "who": "boss",
+        "text": "Biscuit, tell nobody about this.",
+        "voice": "pirate_cove-after-1"
+      },
+      {
+        "who": "hero",
+        "text": "Polly wants a rematch? No thanks.",
+        "voice": "pirate_cove-after-2"
+      }
+    ]
+  },
+  "volcano_base": {
+    "boss": "Professor Magma",
+    "look": "Wild smoking orange hair, singed lab coat over a silver heat suit, thick round glasses, a bubbling tank on the back",
+    "before": [
+      {
+        "who": "boss",
+        "text": "Welcome to my hot new laboratory!",
+        "voice": "volcano_base-before-1"
+      },
+      {
+        "who": "hero",
+        "text": "Your hair is on fire.",
+        "voice": "volcano_base-before-2"
+      },
+      {
+        "who": "boss",
+        "text": "It's called style!",
+        "voice": "volcano_base-before-3"
+      },
+      {
+        "who": "hero",
+        "text": "It's called an emergency.",
+        "voice": "volcano_base-before-4"
+      }
+    ],
+    "after": [
+      {
+        "who": "boss",
+        "text": "My calculations were... toast.",
+        "voice": "volcano_base-after-1"
+      },
+      {
+        "who": "hero",
+        "text": "Now that was a heated argument.",
+        "voice": "volcano_base-after-2"
+      }
+    ]
+  },
+  "cargo_ship": {
+    "boss": "Bosun Barnacle",
+    "look": "Broad and weathered, yellow raincoat, barnacles on the hat, a big anchor on a chain over one shoulder",
+    "before": [
+      {
+        "who": "boss",
+        "text": "All visitors must scrub the deck!",
+        "voice": "cargo_ship-before-1"
+      },
+      {
+        "who": "hero",
+        "text": "I only came for the sea view.",
+        "voice": "cargo_ship-before-2"
+      },
+      {
+        "who": "boss",
+        "text": "Then take my anchor!",
+        "voice": "cargo_ship-before-3"
+      },
+      {
+        "who": "hero",
+        "text": "No thanks, I travel light.",
+        "voice": "cargo_ship-before-4"
+      }
+    ],
+    "after": [
+      {
+        "who": "boss",
+        "text": "Abandon ship! Oh wait, it's mine.",
+        "voice": "cargo_ship-after-1"
+      },
+      {
+        "who": "hero",
+        "text": "Smooth sailing from here.",
+        "voice": "cargo_ship-after-2"
+      }
+    ]
+  },
+  "rail_yard": {
+    "boss": "Stationmaster Steam",
+    "look": "Round and red-cheeked, tall cap, big brass pocket watch, whistle round the neck, a shovel of glowing coal, standing on a steam handcar",
+    "before": [
+      {
+        "who": "boss",
+        "text": "You are four minutes late!",
+        "voice": "rail_yard-before-1"
+      },
+      {
+        "who": "hero",
+        "text": "Traffic. I had to stop for a cow.",
+        "voice": "rail_yard-before-2"
+      },
+      {
+        "who": "boss",
+        "text": "No ticket? Then have some coal!",
+        "voice": "rail_yard-before-3"
+      },
+      {
+        "who": "hero",
+        "text": "That's fine. I brought my own car.",
+        "voice": "rail_yard-before-4"
+      }
+    ],
+    "after": [
+      {
+        "who": "boss",
+        "text": "This boss has been cancelled...",
+        "voice": "rail_yard-after-1"
+      },
+      {
+        "who": "hero",
+        "text": "Right on time, for once.",
+        "voice": "rail_yard-after-2"
+      }
+    ]
+  },
+  "office_tower": {
+    "boss": "Director Deadline",
+    "look": "Sharp grey suit, very long tie, hair shaped like a paper clip, a fan of coloured folders in one hand",
+    "before": [
+      {
+        "who": "boss",
+        "text": "Do you have an appointment?",
+        "voice": "office_tower-before-1"
+      },
+      {
+        "who": "hero",
+        "text": "No, just a complaint.",
+        "voice": "office_tower-before-2"
+      },
+      {
+        "who": "boss",
+        "text": "Then file it! File all of these!",
+        "voice": "office_tower-before-3"
+      },
+      {
+        "who": "hero",
+        "text": "I'll skip to the last page.",
+        "voice": "office_tower-before-4"
+      }
+    ],
+    "after": [
+      {
+        "who": "boss",
+        "text": "I'll need that defeat in writing.",
+        "voice": "office_tower-after-1"
+      },
+      {
+        "who": "hero",
+        "text": "Meeting over. Any questions?",
+        "voice": "office_tower-after-2"
+      }
+    ]
+  },
+  "grand_hotel": {
+    "boss": "Sir Silverspoon",
+    "look": "Tall head waiter, spotless tailcoat, white gloves, hair combed into a perfect swirl, a silver tray of table knives",
+    "before": [
+      {
+        "who": "boss",
+        "text": "Do you have a reservation?",
+        "voice": "grand_hotel-before-1"
+      },
+      {
+        "who": "hero",
+        "text": "Yes, table for one hero.",
+        "voice": "grand_hotel-before-2"
+      },
+      {
+        "who": "boss",
+        "text": "Tonight's special is trouble!",
+        "voice": "grand_hotel-before-3"
+      },
+      {
+        "who": "hero",
+        "text": "I'll take mine to go.",
+        "voice": "grand_hotel-before-4"
+      }
+    ],
+    "after": [
+      {
+        "who": "boss",
+        "text": "The service... was... terrible...",
+        "voice": "grand_hotel-after-1"
+      },
+      {
+        "who": "hero",
+        "text": "One star. The boss was rude.",
+        "voice": "grand_hotel-after-2"
+      }
+    ]
+  },
+  "enemy_hq": {
+    "boss": "The Heavy",
+    "look": "Keep the existing Heavy: huge red armour and rotary blaster, now with two small rocket tubes on the shoulders",
+    "before": [
+      {
+        "who": "boss",
+        "text": "So. You beat all my bosses.",
+        "voice": "enemy_hq-before-1"
+      },
+      {
+        "who": "hero",
+        "text": "Yes. The parrot was the hardest.",
+        "voice": "enemy_hq-before-2"
+      },
+      {
+        "who": "boss",
+        "text": "Nobody gets past the Heavy!",
+        "voice": "enemy_hq-before-3"
+      },
+      {
+        "who": "hero",
+        "text": "I'll go around you. It may take a while.",
+        "voice": "enemy_hq-before-4"
+      }
+    ],
+    "after": [
+      {
+        "who": "boss",
+        "text": "Even my armour... needs a nap.",
+        "voice": "enemy_hq-after-1"
+      },
+      {
+        "who": "hero",
+        "text": "Havoc over. Who wants to dance?",
+        "voice": "enemy_hq-after-2"
+      }
+    ]
+  }
+}
