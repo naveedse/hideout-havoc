@@ -9,6 +9,7 @@ import { MIN_AGE, PORTAL, type Ranked } from './online'
 import { input, type Bubble, type Hud } from './play'
 
 const $ = <T extends HTMLElement>(q: string) => document.querySelector<T>(q)!
+const prefersReducedMotion = () => matchMedia('(prefers-reduced-motion: reduce)').matches
 const num = (n: number) => n.toLocaleString('en-US')
 const icon = (name: string, cls = '') => `<img class="icon ${cls}" src="assets/art/ui/${name}.webp" alt="" />`
 const btn = (action: string, label: string, cls = '', attrs = '') =>
@@ -53,7 +54,7 @@ const CONTROLS = {
   touch: [['Left stick', 'Run, pull down to duck'], ['⬆', 'Jump and climb'], ['Right stick', 'Aim and fire'], ['Bullets', 'Tap to reload'], ['Gun', 'Tap to change gun'], ['Face', 'Call Zay or Ibu'], ['Bomb', 'Clear every bullet'], ['II', 'Pause']],
 }
 export const how = (done: string) => panel('How to play', `
-  <div class="columns how"><video src="how-to-play.mp4" poster="how-to-play.webp" width="600" height="338" autoplay muted loop playsinline controls aria-label="A short clip of the game being played"></video>
+  <div class="columns how"><video src="how-to-play.mp4" poster="how-to-play.webp" width="600" height="338"${prefersReducedMotion() ? '' : ' autoplay'} muted loop playsinline controls aria-label="A short clip of the game being played"></video>
     <dl>${CONTROLS[document.body.classList.contains('touch') ? 'touch' : 'keys'].map(([key, does]) => `<dt><kbd>${key}</kbd></dt><dd>${does}</dd>`).join('')}</dl></div>
   <p class="effect">Shoot enemies when they pop out, and duck behind cover when they fire.</p>
   ${btn('howdone', done, 'primary', 'autofocus')}`, 'backgrounds/back_alley', 'wide')
@@ -231,7 +232,7 @@ function dance(stage: number) {
   const dancer = $<HTMLImageElement>('.dancer')
   const steps = danceSteps(heroLook(STAGES[stage].id))
   let step = 0
-  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  if (!prefersReducedMotion()) {
     const beat = setInterval(() => {
       if (!dancer.isConnected) return clearInterval(beat)
       dancer.src = charUrl(steps[++step % steps.length])
