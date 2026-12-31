@@ -161,8 +161,20 @@ export const accuracy = (r: Pick<RunResult, 'shots' | 'hits'>) => (r.shots ? Mat
 export const clearBonus = (r: RunResult) =>
   balance.clear_bonus.per_health_point * r.health + balance.clear_bonus.per_accuracy_percent * accuracy(r)
 
+const STAR_HEALTH = 50
+const STAR_ACCURACY = 70
+
 export const starsFor = (r: RunResult) =>
-  r.health < 50 ? 1 : accuracy(r) >= 70 && !r.continues ? 3 : 2
+  r.health < STAR_HEALTH ? 1 : accuracy(r) >= STAR_ACCURACY && !r.continues ? 3 : 2
+
+/** What this run missed for its next star, or nothing when it won all three. */
+export function starHint(r: RunResult) {
+  const stars = starsFor(r)
+  if (stars === 1) return `Finish with ${STAR_HEALTH} health or more for 2 stars`
+  if (stars === 3) return ''
+  if (accuracy(r) >= STAR_ACCURACY) return 'Finish without a continue for 3 stars'
+  return `Finish with ${STAR_ACCURACY}% accuracy${r.continues ? ' and no continue' : ''} for 3 stars`
+}
 
 export const chestCoins = (p: Profile, stage: number) =>
   Math.floor(STAGES[stage].chest_coins * (p.stars[stage] ? balance.replay_chest_share : 1))

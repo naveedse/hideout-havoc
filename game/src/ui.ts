@@ -1,7 +1,7 @@
 // Everything drawn as HTML: menus, the in-game readouts and the touch controls.
 import { charUrl, danceSteps, heroLook, lookFor, picture } from './art'
 import {
-  accuracy, AWARDS, balance, bonusAfter, BONUSES, bonusOpen, CHANCES, GUNS, gunStats, helpersIn, introducedIn, isOpen, maxHealth, MAX_LEVEL, STAGES, upgradePrice,
+  accuracy, AWARDS, balance, bonusAfter, BONUSES, bonusOpen, CHANCES, GUNS, gunStats, helpersIn, introducedIn, isOpen, maxHealth, MAX_LEVEL, STAGES, starHint, upgradePrice,
   type EnemyId, type GunId, type Profile, type RunResult, type UpgradeId,
 } from './rules'
 import type { Run } from './save'
@@ -199,12 +199,14 @@ export function clear(p: Profile, stage: number, r: RunResult, got: { chest: num
   const last = stage === STAGES.length - 1
   const extra = bonusAfter(stage)
   const isNew = extra >= 0 && !p.bonus[extra]
+  const hint = starHint(r)
   panel('Stage clear!', `
     <div class="won">${pose(heroLook(STAGES[stage].id), 'cheer', 300, 'dancer')}
       <div><p class="bigstars">${[1, 2, 3].map(i => `<span class="${i <= got.stars ? 'earned' : ''}">${icon(i <= got.stars ? 'star' : 'star_empty')}</span>`).join('')}</p>
         ${icon('chest_open', 'chest')}<p class="effect">Chest +${got.chest} coins</p></div>
       <dl><dt>Score</dt><dd data-count="${got.total}">0</dd><dt>Health left</dt><dd>${r.health}</dd>
         <dt>Accuracy</dt><dd>${accuracy(r)}%</dd><dt>Best combo</dt><dd>x${r.bestCombo}</dd></dl></div>
+    ${hint ? `<p>${hint}</p>` : ''}
     ${got.companion ? `<p class="effect">New power: defeat ${balance.companion.charge_defeats} enemies, then call Zay or Ibu to help</p>` : ''}
     <div class="row">${btn(`begin:${stage}`, 'Replay')}${btn('map', 'Map')}${onward(last, stage, !isNew)}${isNew ? btn(`bonus:${extra}`, `Bonus: ${BONUSES[extra].name}`, 'primary', 'autofocus') : ''}</div>`,
   `backgrounds/${STAGES[stage].id}`, 'wide gold')
