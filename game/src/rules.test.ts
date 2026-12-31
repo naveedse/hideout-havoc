@@ -20,6 +20,17 @@ test('stars and clear bonus', () => {
   expect(R.accuracy({ shots: 0, hits: 0 })).toBe(0)
 })
 
+test('the hint names what this run missed for its next star', () => {
+  expect(R.starHint(run())).toBe('')
+  expect(R.starHint(run({ hits: 7, health: 50 }))).toBe('')
+  expect(R.starHint(run({ hits: 6 }))).toBe('Finish with 70% accuracy for 3 stars')
+  expect(R.starHint(run({ continues: 1 }))).toBe('Finish without a continue for 3 stars')
+  expect(R.starHint(run({ hits: 6, continues: 2 }))).toBe('Finish with 70% accuracy and no continue for 3 stars')
+  // Health comes first: without it, nothing else counts.
+  expect(R.starHint(run({ health: 49 }))).toBe('Finish with 50 health or more for 2 stars')
+  expect(R.starHint(run({ health: 49, hits: 6, continues: 1 }))).toBe('Finish with 50 health or more for 2 stars')
+})
+
 test('first clear pays the full chest and opens the next stage, a replay pays a quarter and never lowers a record', () => {
   const p = R.newProfile()
   expect(R.isOpen(p, 1)).toBe(false)
