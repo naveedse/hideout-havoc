@@ -2,6 +2,7 @@
 # The code only. Source art, sound and video are large and stay on the Mac.
 /*
 !/.gitignore
+!/.github/
 !/README.md
 !/CONTRIBUTING.md
 !/LICENSE
