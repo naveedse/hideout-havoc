@@ -49,7 +49,7 @@ export function loading(share: number) {
 // Escape also closes the full screen of a game site, so there players are told the other key.
 const PAUSE_KEY = PORTAL ? 'P' : 'Esc'
 const CONTROLS = {
-  keys: [['A D', 'Run'], ['S', 'Duck behind cover'], ['Space', 'Jump and climb'], ['Mouse', 'Aim, hold to fire'], ['R', 'Reload'], ['Q', 'Change gun'], ['E', 'Call Zay or Ibu'], ['B', 'Power bomb'], [PAUSE_KEY, 'Pause']],
+  keys: [['A D / ← →', 'Run'], ['S / ↓', 'Duck behind cover'], ['Space / W / ↑', 'Jump and climb'], ['Mouse', 'Aim, hold to fire'], ['R', 'Reload'], ['Q', 'Change gun'], ['E', 'Call Zay or Ibu'], ['B', 'Power bomb'], ['M', 'Mute'], [PAUSE_KEY, 'Pause']],
   touch: [['Left stick', 'Run, pull down to duck'], ['⬆', 'Jump and climb'], ['Right stick', 'Aim and fire'], ['Bullets', 'Tap to reload'], ['Gun', 'Tap to change gun'], ['Face', 'Call Zay or Ibu'], ['Bomb', 'Clear every bullet'], ['II', 'Pause']],
 }
 export const how = (done: string) => panel('How to play', `
